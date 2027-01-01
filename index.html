@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MineDelta Gun 枪械查询</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1b2430;--muted:#6b7687;--line:#e3e8f0;--accent:#1f4e78;--accent2:#2f7ec4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+header{background:linear-gradient(120deg,#1f4e78,#2f7ec4);color:#fff;padding:22px 28px}
+header h1{margin:0;font-size:22px;letter-spacing:.5px}
+header p{margin:6px 0 0;opacity:.88;font-size:13px}
+.wrap{max-width:1320px;margin:0 auto;padding:20px 24px 50px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px;box-shadow:0 1px 3px rgba(20,40,70,.04)}
+.card h2{margin:0 0 12px;font-size:15px;color:var(--accent)}
+.bands{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.band{border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer;transition:.15s;background:#fbfcfe}
+.band:hover,.band.active{border-color:var(--accent2);background:#eaf3fb}
+.band .t{font-weight:700;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+input,select,button{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:2px solid #b9d8f2;border-color:var(--accent2)}
+input[type=text],input[type=number]{min-width:110px}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer;font-weight:600}
+button:hover{background:#163c5c}
+button.ghost{background:#fff;color:var(--accent);border-color:var(--accent2)}
+button.ghost:hover{background:#eaf3fb}
+.count{margin-top:10px;font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{background:#f0f4f9;color:var(--accent);font-weight:700;position:sticky;top:0;z-index:1}
+tbody tr:hover{background:#f7fbff}
+tbody tr.detail{background:#f8fafc}
+tbody tr.detail td{white-space:normal}
+.num{font-family:ui-monospace,Consolas,monospace}
+.pill{display:inline-block;padding:1px 7px;border-radius:10px;font-size:11px;font-weight:700;color:#fff}
+.t-rifle{background:#3b78b8}.t-pistol{background:#7a60b8}.t-mg{background:#c25e3a}
+.t-smg{background:#4a9a64}.t-shotgun{background:#c29120}.t-sniper{background:#b84444}
+.t-other{background:#77879a}
+.tier{display:inline-block;min-width:24px;text-align:center;padding:1px 6px;border-radius:4px;font-size:11px;font-weight:700;background:#e3eef8;color:var(--accent)}
+.tier.T5,.tier.T6{background:#fde8e0;color:#a63d20}
+.ammo-list{max-width:280px;white-space:normal;line-height:1.6}
+.ammo-tag{display:inline-block;background:#eef4fa;color:#2a4d6e;border-radius:4px;padding:1px 6px;margin:1px 3px 1px 0;font-size:12px}
+.mini{width:100%;border-collapse:collapse;font-size:12px}
+.mini th,.mini td{padding:4px 8px;border-bottom:1px dashed var(--line)}
+.mini th{background:#eef3f8;position:static}
+.exp{cursor:pointer;color:var(--accent2);font-weight:700;text-decoration:underline}
+.empty{text-align:center;color:var(--muted);padding:30px}
+.scroll{overflow:auto;max-height:70vh}
+.muted{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>MineDelta Gun · 枪械查询</h1>
+  <p>枪械伤害、穿甲与适配弹种一览</p>
+</header>
+<div class="wrap">
+
+<div class="card">
+  <h2>枪种（点击卡片筛选）</h2>
+  <div class="bands" id="bands"></div>
+</div>
+
+<div class="card">
+  <h2>查询条件</h2>
+  <div class="row">
+    <label style="flex:2">搜索枪械名称 / 弹药名称
+      <input id="q" type="text" placeholder="如 AKM、AWM、5.45x39、BP">
+    </label>
+    <label>枪种
+      <select id="type"><option value="">全部</option></select>
+    </label>
+    <label>最低伤害 <input id="dmin" type="number" step="0.1" style="width:90px"></label>
+    <label>最高伤害 <input id="dmax" type="number" step="0.1" style="width:90px"></label>
+    <label>最低穿甲 <input id="amin" type="number" step="0.01" style="width:90px"></label>
+    <label>弹种穿透等级
+      <select id="tier"><option value="">全部</option><option>T1</option><option>T2</option><option>T3</option><option>T4</option><option>T5</option><option>T6</option></select>
+    </label>
+    <button class="ghost" id="resetBtn">重置</button>
+    <button class="ghost" id="exportBtn">导出 CSV</button>
+  </div>
+  <div class="count" id="countText"></div>
+</div>
+
+<div class="card" style="padding:0;overflow:hidden">
+  <div class="scroll">
+    <table id="tbl">
+      <thead><tr>
+        <th>枪械名称</th><th>枪种</th><th>适配弹种</th>
+        <th>伤害</th><th>穿甲率</th><th>穿透</th><th>穿透等级</th><th>弹种数</th><th>弹种</th>
+      </tr></thead>
+      <tbody id="tb"><tr><td colspan="9" class="empty">加载中…</td></tr></tbody>
+    </table>
+  </div>
+</div>
+</div>
+
+<script>
+let DATA={guns:[],bands:[]}, expanded=new Set();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const typeLabel=t=>(DATA.bands.find(b=>b.type===t)||{}).label_zh||t;
+const typeClass=t=>DATA.bands.some(b=>b.type===t)?'t-'+t:'t-other';
+function syncUrl(){
+  const p=new URLSearchParams();
+  if($('type').value)p.set('type',$('type').value);
+  if($('q').value.trim())p.set('q',$('q').value.trim());
+  const s=p.toString();
+  history.replaceState(null,'',s?('?'+s):location.pathname);
+}
+function readUrl(){
+  const p=new URLSearchParams(location.search);
+  if(p.has('type'))$('type').value=p.get('type');
+  if(p.has('q'))$('q').value=p.get('q');
+}
+function renderBands(){
+  const counts={}; DATA.guns.forEach(g=>counts[g.type]=(counts[g.type]||0)+1);
+  $('bands').innerHTML=DATA.bands.map(b=>
+    `<div class="band ${$('type').value===b.type?'active':''}" data-type="${esc(b.type)}">
+      <div class="t">${esc(b.label_zh)} <span class="muted">${esc(b.label_en)}</span> · ${counts[b.type]||0} 把</div>
+    </div>`).join('');
+  document.querySelectorAll('.band').forEach(el=>el.onclick=()=>{
+    $('type').value=($('type').value===el.dataset.type)?'':el.dataset.type;
+    syncUrl();renderBands();render();
+  });
+  const sel=$('type'),cur=sel.value;
+  sel.innerHTML='<option value="">全部</option>'+DATA.bands.map(b=>`<option value="${esc(b.type)}">${esc(b.label_zh)}</option>`).join('');
+  sel.value=cur;
+}
+function allAmmoNames(g){
+  const out=[];
+  if(g.base_ammo_name)out.push(g.base_ammo_name);
+  (g.ammo_types||[]).forEach(a=>{const n=a.name||a.ammo;if(n&&!out.includes(n))out.push(n);});
+  return out;
+}
+function filtered(){
+  const q=$('q').value.trim().toLowerCase(),t=$('type').value;
+  const dmin=$('dmin').value!==''?parseFloat($('dmin').value):null;
+  const dmax=$('dmax').value!==''?parseFloat($('dmax').value):null;
+  const amin=$('amin').value!==''?parseFloat($('amin').value):null;
+  const tier=$('tier').value;
+  return DATA.guns.filter(g=>{
+    if(t&&g.type!==t)return false;
+    if(q&&!(`${g.display_name||g.name_zh||g.name_en||''} ${allAmmoNames(g).join(' ')}`.toLowerCase().includes(q)))return false;
+    if(dmin!==null&&!(g.damage>=dmin))return false;
+    if(dmax!==null&&!(g.damage<=dmax))return false;
+    if(amin!==null&&!(g.armor_ignore>=amin))return false;
+    if(tier&&!(g.ammo_types||[]).some(a=>'T'+a.penetration===tier))return false;
+    return true;
+  });
+}
+function ammoRowsHtml(g){
+  const list=g.ammo_types||[];
+  if(!list.length)return '<div class="muted">无适配弹种</div>';
+  return `<table class="mini"><thead><tr><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>穿透等级</th><th>弹速</th></tr></thead><tbody>`+
+    list.map(a=>`<tr><td>${esc(a.name||a.ammo)}</td><td><span class="tier T${esc(a.penetration)}">T${esc(a.penetration)}</span></td>
+      <td class="num">${esc(a.damage)}</td><td class="num">${esc(a.armor_ignore)}</td><td class="num">${esc(a.pierce)}</td>
+      <td class="num">${esc(a.penetration)}</td><td class="num">${esc(a.speed)}</td></tr>`).join('')+'</tbody></table>';
+}
+function render(){
+  const list=filtered();
+  $('countText').textContent=`共 ${list.length} / ${DATA.guns.length} 把枪`;
+  if(!list.length){$('tb').innerHTML='<tr><td colspan="9" class="empty">没有匹配的枪械</td></tr>';return;}
+  let html='';
+  for(const g of list){
+    const tiers=(g.ammo_types||[]).map(a=>a.penetration).filter(x=>x!=null);
+    const trange=tiers.length?`T${Math.min(...tiers)}–T${Math.max(...tiers)}`:'-';
+    const open=expanded.has(g.id);
+    const names=allAmmoNames(g);
+    const shown=names.slice(0,3).map(n=>`<span class="ammo-tag">${esc(n)}</span>`).join('')+(names.length>3?`<span class="muted">等 ${names.length} 种</span>`:'');
+    html+=`<tr>
+      <td><b>${esc(g.display_name||g.name_zh||g.name_en||'-')}</b></td>
+      <td><span class="pill ${typeClass(g.type)}">${esc(typeLabel(g.type))}</span></td>
+      <td class="ammo-list" title="${esc(names.join('、'))}">${shown||'-'}</td>
+      <td class="num">${esc(g.damage)}</td>
+      <td class="num">${esc(g.armor_ignore)}</td>
+      <td class="num">${esc(g.pierce)}</td>
+      <td>${esc(g.penetration?('T'+g.penetration):'-')}</td>
+      <td class="num">${(g.ammo_types||[]).length}</td>
+      <td><span class="exp" data-id="${esc(g.id)}">${open?'收起':'展开 '+trange}</span></td>
+    </tr>`;
+    if(open)html+=`<tr class="detail"><td colspan="9">${ammoRowsHtml(g)}</td></tr>`;
+  }
+  $('tb').innerHTML=html;
+  document.querySelectorAll('.exp').forEach(el=>el.onclick=()=>{
+    expanded.has(el.dataset.id)?expanded.delete(el.dataset.id):expanded.add(el.dataset.id);render();
+  });
+}
+async function load(){
+  const p=new URLSearchParams(location.search);
+  const url=p.get('url')||'./gun_data.json';
+  try{
+    const res=await fetch(url,{cache:'no-store'});
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const json=await res.json();
+    if(!Array.isArray(json.guns))throw new Error('缺少枪械数据');
+    DATA={bands:json.bands||[],guns:json.guns};
+    renderBands();render();
+  }catch(e){$('tb').innerHTML='<tr><td colspan="9" class="empty">数据加载失败</td></tr>';}
+}
+function exportCsv(){
+  const list=filtered();
+  const head=['枪械名称','枪种','适配弹种','伤害','穿甲率','穿透','穿透等级','弹种数'];
+  const lines=[head.join(',')].concat(list.map(g=>[
+    g.display_name||g.name_zh||g.name_en||'',typeLabel(g.type),allAmmoNames(g).join('、'),
+    g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).length
+  ].map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')));
+  const blob=new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='minedelta_gun_query.csv';a.click();URL.revokeObjectURL(a.href);
+}
+$('exportBtn').onclick=exportCsv;
+$('resetBtn').onclick=()=>{['q','type','dmin','dmax','amin','tier'].forEach(k=>$(k).value='');syncUrl();renderBands();render();};
+['q','type','dmin','dmax','amin','tier'].forEach(k=>{
+  $(k).addEventListener('input',()=>{syncUrl();render();});
+  $(k).addEventListener('change',()=>{syncUrl();renderBands();render();});
+});
+readUrl();load();
+</script>
+</body>
+</html>
