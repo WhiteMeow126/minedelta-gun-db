@@ -10073,43 +10073,6 @@
       "wip": false
     },
     {
-      "id": "usp",
-      "display_name": "USP 消音版",
-      "name_zh": "USP 消音版",
-      "name_en": "",
-      "type": "pistol",
-      "ammo": "minedelta_ammo:md_45acp_fmj",
-      "base_ammo_name": ".45 ACP FMJ 全金属被甲弹",
-      "damage": 7.17,
-      "armor_ignore": 0.26,
-      "pierce": 1,
-      "penetration": 3,
-      "bullet_amount": 1,
-      "rpm": 352,
-      "ammo_amount": 12,
-      "ammo_types": [
-        {
-          "ammo": "minedelta_ammo:md_45acp_ap",
-          "name": ".45 ACP AP 穿甲弹",
-          "damage": 6,
-          "armor_ignore": 0.35,
-          "pierce": 2,
-          "penetration": 6,
-          "speed": 87.6
-        },
-        {
-          "ammo": "minedelta_ammo:md_45acp_rip",
-          "name": ".45 RIP 撕裂弹",
-          "damage": 8.6,
-          "armor_ignore": 0.26,
-          "pierce": 1,
-          "penetration": 3,
-          "speed": 86
-        }
-      ],
-      "wip": false
-    },
-    {
       "id": "uzi",
       "display_name": "乌兹冲锋枪",
       "name_zh": "乌兹冲锋枪",
