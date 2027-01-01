@@ -49,6 +49,13 @@ button.ctl.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .badge.T4{background:#f3e8ff;color:#7e22ce}
 .badge.T5{background:#fef9c3;color:#a16207}
 .badge.T6{background:#fee2e2;color:#b91c1c}
+.badge.mod{background:#ede9fe;color:#6d28d9}
+.badge.solo{background:#e0f2fe;color:#0369a1}
+.tip{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;border-radius:7px;padding:8px 12px;font-size:12px;margin-bottom:14px}
+.compare{display:flex;align-items:center;gap:14px;margin-top:10px;flex-wrap:wrap}
+.compare>div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--muted)}
+.compare img{width:64px;height:64px;object-fit:contain;border:1px solid var(--line);border-radius:7px;background:var(--soft)}
+.compare .arrow{font-size:18px;color:var(--muted)}
 .detail{grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:16px 18px;margin-top:-4px}
 .detail h3{margin:0 0 10px;font-size:15px}
 .stats{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px}
@@ -88,15 +95,18 @@ footer{max-width:1200px;margin:0 auto;padding:0 20px 30px;color:var(--muted);fon
     <button class="ctl" id="csvBtn">导出 CSV</button>
     <span class="summary" id="summary"></span>
   </div>
+  <div class="tip" id="skinTip" style="display:none">说明：涂装模块以配件形式安装到对应基础枪的模块槽；标为「独立皮肤枪」的枪械本身即为皮肤，无基础枪可替换。</div>
   <div class="grid" id="grid"></div>
 </div>
 <footer>数据仅供游戏内参考，具体数值以游戏实装为准。</footer>
 <script>
 const TABS=[{id:'gun',label:'枪械图鉴',short:'枪械',file:'gun_data.json',key:'guns',ph:'搜索枪械...'},
+            {id:'skin',label:'皮肤图鉴',short:'皮肤',file:'skin_data.json',key:'skins',ph:'搜索皮肤 / 适用枪械...'},
             {id:'attachment',label:'配件图鉴',short:'配件',file:'attachment_data.json',key:'attachments',ph:'搜索配件...'},
             {id:'ammo',label:'弹药图鉴',short:'弹药',file:'ammo_data.json',key:'ammos',ph:'搜索弹药...'}];
 const TYPE_ZH={rifle:'步枪',pistol:'手枪',smg:'冲锋枪',shotgun:'霰弹枪',sniper:'狙击步枪',mg:'机枪',dmr:'射手步枪',rpg:'火箭筒',
                scope:'瞄具',grip:'握把',muzzle:'枪口',extended_mag:'弹匣',stock:'枪托',laser:'激光'};
+const TYPE_ORDER=['步枪','手枪','冲锋枪','霰弹枪','狙击步枪','机枪','射手步枪','火箭筒'];
 const DATA={}, $=id=>document.getElementById(id);
 let tab='gun', wipOnly=false, openKey=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -119,20 +129,22 @@ function renderFilters(){
   const items=list();
   let opts=[];
   if(tab==='gun'){const s=new Set(items.map(x=>TYPE_ZH[x.type]||x.type));opts=[...s].sort();}
+  else if(tab==='skin'){const ord=v=>{const i=TYPE_ORDER.indexOf(v);return i<0?99:i;};const s=new Set(items.map(x=>x.gun_type_zh||x.gun_type||''));opts=[...s].sort((a,b)=>ord(a)-ord(b)||a.localeCompare(b,'zh'));}
   else if(tab==='attachment'){const s=new Set(items.map(x=>x.type));opts=[...s].sort();}
   else {const s=new Set(items.map(x=>x.caliber));opts=[...s].sort().slice(0,60);}
-  $('type').innerHTML='<option value="">'+({gun:'全部枪种',attachment:'全部类型',ammo:'全部口径'}[tab])+'</option>'+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
+  $('type').innerHTML='<option value="">'+({gun:'全部枪种',skin:'全部枪种',attachment:'全部类型',ammo:'全部口径'}[tab])+'</option>'+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
   $('type').style.display=(opts.length&&tab!=='gun')?'':'none';
   $('tier').style.display=tab==='ammo'?'':'none';
   $('wipBtn').style.display=(tab==='gun'||tab==='attachment')?'':'none';
   $('wipBtn').classList.toggle('on',wipOnly);
+  $('skinTip').style.display=tab==='skin'?'':'none';
 }
 function nm(x){return x.name||x.display_name||x.name_zh||x.name_en||'';}
 function filtered(){
   const q=$('q').value.trim().toLowerCase(), ty=$('type').value, tr=$('tier').value;
   return list().filter(x=>{
-    if(q&&!((nm(x))+' '+(x.type||'')+' '+(x.caliber||'')+' '+((x.ammo_types||[]).map(a=>a.name).join(' '))).toLowerCase().includes(q))return false;
-    if(ty&&tab!=='gun'){const v=tab==='attachment'?x.type:x.caliber;if(v!==ty)return false;}
+    if(q&&!((nm(x))+' '+(x.full_name||'')+' '+(x.type||'')+' '+(x.gun_name||'')+' '+(x.gun_type_zh||'')+' '+(x.kind||'')+' '+(x.caliber||'')+' '+((x.ammo_types||[]).map(a=>a.name).join(' '))).toLowerCase().includes(q))return false;
+    if(ty&&tab!=='gun'){const v=tab==='attachment'?x.type:tab==='skin'?(x.gun_type_zh||x.gun_type):x.caliber;if(v!==ty)return false;}
     if(tr&&String(x.tier)!==tr)return false;
     if(wipOnly&&!x.wip)return false;
     return true;
@@ -154,6 +166,19 @@ function detailHtml(x){
       ${ats.length?`<table><thead><tr><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>弹速</th></tr></thead><tbody>
         ${ats.map(a=>`<tr><td>${esc(a.name||'')}</td><td><span class="badge T${esc(a.penetration)}">T${esc(a.penetration)}</span></td><td class="num">${fmt(a.damage)}</td><td class="num">${fmt(a.armor_ignore)}</td><td class="num">${fmt(a.pierce)}</td><td class="num">${fmt(a.speed)}</td></tr>`).join('')}
       </tbody></table>`:''}
+    </div>`;
+  }
+  if(tab==='skin'){
+    const isMod=x.kind==='涂装模块';
+    return `<div class="detail">
+      <h3>${esc(x.full_name||nm(x))}</h3>
+      <div class="stats">
+        <div class="stat"><span class="k">形式</span><span class="v">${esc(x.kind||'')}</span></div>
+        <div class="stat"><span class="k">${isMod?'适用基础枪':'枪种'}</span><span class="v">${esc(isMod?(x.gun_name||'-'):(x.gun_type_zh||''))}</span></div>
+        <div class="stat"><span class="k">枪种</span><span class="v">${esc(x.gun_type_zh||'')}</span></div>
+        <div class="stat"><span class="k">获取方式</span><span class="v">${isMod?'安装到基础枪模块槽':'独立枪械（无配方）'}</span></div>
+      </div>
+      ${isMod&&x.gun_icon?`<div class="compare"><div><img src="${x.gun_icon}" alt=""><span>基础枪</span></div><div class="arrow">→</div><div><img src="${x.icon}" alt=""><span>涂装模块</span></div></div>`:''}
     </div>`;
   }
   if(tab==='attachment'){
@@ -188,9 +213,13 @@ function render(){
     if(tab==='gun'){
       const names=(x.ammo_types||[]).map(a=>a.name).filter(Boolean);
       sub=names.length?(names.slice(0,2).join('、')+(names.length>2?` 等 ${names.length} 种`:'')):'-';
+    } else if(tab==='skin'){
+      sub=x.kind==='涂装模块'?('适用：'+(x.gun_name||'-')):(x.gun_type_zh||'');
     } else sub=tab==='attachment'?x.type:(x.caliber||'');
     const k=keyOf(x,i);
-    const badge=(tab==='ammo'?`<span class="badge T${esc(x.tier)}">T${esc(x.tier)}</span>`:'')+(x.wip?'<span class="badge wip">WIP</span>':'');
+    const badge=(tab==='ammo'?`<span class="badge T${esc(x.tier)}">T${esc(x.tier)}</span>`:'')
+      +(tab==='skin'?`<span class="badge ${x.kind==='涂装模块'?'mod':'solo'}">${esc(x.kind||'')}</span>`:'')
+      +(x.wip?'<span class="badge wip">WIP</span>':'');
     parts.push(`<div class="card ${x.wip?'wip':''} ${openKey===k?'open':''}" data-k="${esc(k)}" data-i="${i}">
       <div class="icon">${x.icon?`<img src="${x.icon}" alt="">`:''}</div>
       <div class="meta"><div class="name">${esc(nm(x))}</div><div class="sub">${esc(sub)} ${badge}</div></div>
@@ -205,6 +234,8 @@ function exportCsv(){
   let head,body;
   if(tab==='gun'){head=['枪械名称','伤害','穿甲率','穿透','穿透等级','适配弹种','状态'];
     body=rows.map(g=>[nm(g),g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成']);}
+  else if(tab==='skin'){head=['皮肤名称','形式','适用基础枪','枪种','获取方式'];
+    body=rows.map(s=>[s.full_name||s.name,s.kind,s.kind==='涂装模块'?(s.gun_name||''):'',s.gun_type_zh||'',s.kind==='涂装模块'?'安装到基础枪模块槽':'独立枪械（无配方）']);}
   else if(tab==='attachment'){head=['配件名称','类型','状态','可制作'];body=rows.map(a=>[a.name,a.type,a.wip?'WIP':'已完成',a.craftable?'是':'否']);}
   else {head=['弹药名称','口径','等级','伤害','穿甲率','穿透','弹速','可制作'];body=rows.map(a=>[a.name,a.caliber,'T'+a.tier,a.damage,a.armor_ignore,a.pierce,a.speed,a.craftable?'是':'否']);}
   const csv='\ufeff'+[head,...body].map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
@@ -212,7 +243,7 @@ function exportCsv(){
   a.download=`Minedelta_${cfg().short}.csv`;a.click();URL.revokeObjectURL(a.href);
 }
 async function init(){
-  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101c',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
+  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101d',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
   $('q').value=qp.get('q')||'';$('q').placeholder=cfg().ph;$('crumbCur').textContent=cfg().short;
   renderTabs();renderFilters();
   const ty=qp.get('type');if(ty)$('type').value=ty;
