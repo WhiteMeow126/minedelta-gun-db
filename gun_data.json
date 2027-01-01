@@ -2363,7 +2363,7 @@
       "damage": 7.38,
       "armor_ignore": 0.27,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 3,
       "bullet_amount": 1,
       "rpm": 900,
       "ammo_amount": 10,
@@ -3995,7 +3995,7 @@
       "damage": 25.55,
       "armor_ignore": 0.1,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 6,
       "bullet_amount": 1,
       "rpm": 150,
       "ammo_amount": 1,
@@ -4006,7 +4006,7 @@
           "damage": 25,
           "armor_ignore": 1.0,
           "pierce": 1,
-          "penetration": null,
+          "penetration": 6,
           "speed": 76
         },
         {
@@ -4024,7 +4024,7 @@
           "damage": 32,
           "armor_ignore": 0.2,
           "pierce": 0,
-          "penetration": null,
+          "penetration": 4,
           "speed": 76
         }
       ],
@@ -5202,7 +5202,7 @@
       "damage": 9.66,
       "armor_ignore": 0.0,
       "pierce": 0,
-      "penetration": null,
+      "penetration": 6,
       "bullet_amount": 1,
       "rpm": 150,
       "ammo_amount": 1,
@@ -5213,7 +5213,7 @@
           "damage": null,
           "armor_ignore": null,
           "pierce": null,
-          "penetration": null,
+          "penetration": 6,
           "speed": null
         },
         {
@@ -5231,7 +5231,7 @@
           "damage": 30.9,
           "armor_ignore": 0.2,
           "pierce": 0,
-          "penetration": null,
+          "penetration": 4,
           "speed": 76
         }
       ],
@@ -8958,7 +8958,7 @@
       "damage": 7.4,
       "armor_ignore": 0.27,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 3,
       "bullet_amount": 1,
       "rpm": 900,
       "ammo_amount": 10,
@@ -9022,7 +9022,7 @@
       "damage": 7.0,
       "armor_ignore": 0.27,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 3,
       "bullet_amount": 1,
       "rpm": 900,
       "ammo_amount": 10,
@@ -9259,7 +9259,7 @@
       "damage": 12.0,
       "armor_ignore": 0.6,
       "pierce": 4,
-      "penetration": null,
+      "penetration": 1,
       "bullet_amount": 1,
       "rpm": 220,
       "ammo_amount": 5,
@@ -9270,7 +9270,7 @@
           "damage": null,
           "armor_ignore": null,
           "pierce": null,
-          "penetration": null,
+          "penetration": 1,
           "speed": null
         }
       ],
