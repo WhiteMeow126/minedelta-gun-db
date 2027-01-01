@@ -122,7 +122,7 @@ function renderFilters(){
   else if(tab==='attachment'){const s=new Set(items.map(x=>x.type));opts=[...s].sort();}
   else {const s=new Set(items.map(x=>x.caliber));opts=[...s].sort().slice(0,60);}
   $('type').innerHTML='<option value="">'+({gun:'全部枪种',attachment:'全部类型',ammo:'全部口径'}[tab])+'</option>'+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
-  $('type').style.display=opts.length?'':'none';
+  $('type').style.display=(opts.length&&tab!=='gun')?'':'none';
   $('tier').style.display=tab==='ammo'?'':'none';
   $('wipBtn').style.display=(tab==='gun'||tab==='attachment')?'':'none';
   $('wipBtn').classList.toggle('on',wipOnly);
@@ -131,7 +131,7 @@ function filtered(){
   const q=$('q').value.trim().toLowerCase(), ty=$('type').value, tr=$('tier').value;
   return list().filter(x=>{
     if(q&&!((x.name||'')+' '+(x.type||'')+' '+(x.caliber||'')+' '+((x.ammo_types||[]).map(a=>a.name).join(' '))).toLowerCase().includes(q))return false;
-    if(ty){const v=tab==='gun'?(TYPE_ZH[x.type]||x.type):tab==='attachment'?x.type:x.caliber;if(v!==ty)return false;}
+    if(ty&&tab!=='gun'){const v=tab==='attachment'?x.type:x.caliber;if(v!==ty)return false;}
     if(tr&&String(x.tier)!==tr)return false;
     if(wipOnly&&!x.wip)return false;
     return true;
@@ -145,7 +145,6 @@ function detailHtml(x){
       ${x.wip?'<div class="note">【WIP】该枪械模型 / 贴图尚在制作中，当前为兼容版本。</div>':''}
       <h3>${esc(x.name||'')}</h3>
       <div class="stats">
-        <div class="stat"><span class="k">枪种</span><span class="v">${esc(TYPE_ZH[x.type]||x.type)}</span></div>
         <div class="stat"><span class="k">伤害</span><span class="v">${fmt(x.damage)}</span></div>
         <div class="stat"><span class="k">穿甲率</span><span class="v">${fmt(x.armor_ignore)}</span></div>
         <div class="stat"><span class="k">穿透</span><span class="v">${fmt(x.pierce)}</span></div>
@@ -184,7 +183,12 @@ function render(){
   $('summary').textContent=`共 ${rows.length} 条`;
   const parts=[];
   rows.forEach((x,i)=>{
-    const k=keyOf(x,i), sub=tab==='gun'?(TYPE_ZH[x.type]||x.type)+` · ${(x.ammo_types||[]).length} 种弹`:tab==='attachment'?x.type:(x.caliber||'');
+    let sub;
+    if(tab==='gun'){
+      const names=(x.ammo_types||[]).map(a=>a.name).filter(Boolean);
+      sub=names.length?(names.slice(0,2).join('、')+(names.length>2?` 等 ${names.length} 种`:'')):'-';
+    } else sub=tab==='attachment'?x.type:(x.caliber||'');
+    const k=keyOf(x,i);
     const badge=(tab==='ammo'?`<span class="badge T${esc(x.tier)}">T${esc(x.tier)}</span>`:'')+(x.wip?'<span class="badge wip">WIP</span>':'');
     parts.push(`<div class="card ${x.wip?'wip':''} ${openKey===k?'open':''}" data-k="${esc(k)}" data-i="${i}">
       <div class="icon">${x.icon?`<img src="${x.icon}" alt="">`:''}</div>
@@ -198,8 +202,8 @@ function render(){
 function exportCsv(){
   const rows=filtered();
   let head,body;
-  if(tab==='gun'){head=['枪械名称','枪种','伤害','穿甲率','穿透','穿透等级','适配弹种','状态'];
-    body=rows.map(g=>[g.name,TYPE_ZH[g.type]||g.type,g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成']);}
+  if(tab==='gun'){head=['枪械名称','伤害','穿甲率','穿透','穿透等级','适配弹种','状态'];
+    body=rows.map(g=>[g.name,g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成']);}
   else if(tab==='attachment'){head=['配件名称','类型','状态','可制作'];body=rows.map(a=>[a.name,a.type,a.wip?'WIP':'已完成',a.craftable?'是':'否']);}
   else {head=['弹药名称','口径','等级','伤害','穿甲率','穿透','弹速','可制作'];body=rows.map(a=>[a.name,a.caliber,'T'+a.tier,a.damage,a.armor_ignore,a.pierce,a.speed,a.craftable?'是':'否']);}
   const csv='\ufeff'+[head,...body].map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
