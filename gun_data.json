@@ -232,7 +232,7 @@
         },
         {
           "ammo": "minedelta_ammo:md_9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -2481,7 +2481,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -2580,7 +2580,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -2713,7 +2713,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -3090,7 +3090,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -3189,7 +3189,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -3846,7 +3846,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -4169,7 +4169,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -5502,7 +5502,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -6077,7 +6077,7 @@
         },
         {
           "ammo": "minedelta_ammo:md_9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -6167,7 +6167,7 @@
         },
         {
           "ammo": "minedelta_ammo:md_9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -6401,7 +6401,7 @@
         },
         {
           "ammo": "minedelta_ammo:md_9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -6625,7 +6625,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -6904,7 +6904,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -8743,7 +8743,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
           "pierce": 2,
@@ -9346,7 +9346,7 @@
         },
         {
           "ammo": "minedelta_ammo:9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
@@ -9670,7 +9670,7 @@
         },
         {
           "ammo": "minedelta_ammo:md_9x19_ap63",
-          "name": "9x19毫米 AP 6.3",
+          "name": "9x19毫米 AP6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
           "pierce": 1,
