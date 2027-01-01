@@ -197,7 +197,7 @@ async function load(){
     if(!res.ok)throw new Error('HTTP '+res.status);
     const json=await res.json();
     if(!Array.isArray(json.guns))throw new Error('缺少枪械数据');
-    DATA={bands:json.bands||[],guns:json.guns};
+    DATA={bands:json.bands||[],guns:(json.guns||[]).filter(g=>!/[|｜]/.test(g.display_name||g.name_zh||''))};
     renderBands();render();
   }catch(e){$('tb').innerHTML='<tr><td colspan="9" class="empty">数据加载失败</td></tr>';}
 }
