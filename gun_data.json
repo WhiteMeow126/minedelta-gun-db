@@ -6720,13 +6720,13 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:md_58x42_rrlp",
-          "name": "5.8x42毫米 低侵彻力弹",
+          "ammo": "minedelta_ammo:md_58x42_dbp10",
+          "name": "5.8x42毫米 DBP10",
           "damage": 7.14,
-          "armor_ignore": 0.25,
-          "pierce": 1,
-          "penetration": 1,
-          "speed": 265
+          "armor_ignore": 0.41,
+          "pierce": 2,
+          "penetration": 5,
+          "speed": 280
         },
         {
           "ammo": "minedelta_ammo:md_58x42_dbp191",
@@ -6738,13 +6738,13 @@
           "speed": 285
         },
         {
-          "ammo": "minedelta_ammo:md_58x42_dbp10",
-          "name": "5.8x42毫米 DBP10",
+          "ammo": "minedelta_ammo:md_58x42_dbp95",
+          "name": "5.8x42毫米 DBP95",
           "damage": 7.14,
-          "armor_ignore": 0.41,
-          "pierce": 2,
-          "penetration": 5,
-          "speed": 280
+          "armor_ignore": 0.37,
+          "pierce": 1,
+          "penetration": 4,
+          "speed": 285
         },
         {
           "ammo": "minedelta_ammo:md_58x42_dvc12",
@@ -6754,6 +6754,15 @@
           "pierce": 2,
           "penetration": 6,
           "speed": 300
+        },
+        {
+          "ammo": "minedelta_ammo:md_58x42_rrlp",
+          "name": "5.8x42毫米 低侵彻力弹",
+          "damage": 7.14,
+          "armor_ignore": 0.25,
+          "pierce": 1,
+          "penetration": 1,
+          "speed": 265
         }
       ]
     },
@@ -6789,6 +6798,15 @@
           "armor_ignore": 0.33,
           "pierce": 1,
           "penetration": 3,
+          "speed": 285
+        },
+        {
+          "ammo": "minedelta_ammo:md_58x42_dbp95",
+          "name": "5.8x42毫米 DBP95",
+          "damage": 7.14,
+          "armor_ignore": 0.37,
+          "pierce": 1,
+          "penetration": 4,
           "speed": 285
         },
         {
@@ -6843,6 +6861,15 @@
           "armor_ignore": 0.33,
           "pierce": 1,
           "penetration": 3,
+          "speed": 285
+        },
+        {
+          "ammo": "minedelta_ammo:md_58x42_dbp95",
+          "name": "5.8x42毫米 DBP95",
+          "damage": 7.14,
+          "armor_ignore": 0.37,
+          "pierce": 1,
+          "penetration": 4,
           "speed": 285
         },
         {
