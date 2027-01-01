@@ -43,6 +43,10 @@ tbody tr.detail td{white-space:normal}
 .tier.T5,.tier.T6{background:#fde8e0;color:#a63d20}
 .ammo-list{max-width:280px;white-space:normal;line-height:1.6}
 .ammo-tag{display:inline-block;background:#eef4fa;color:#2a4d6e;border-radius:4px;padding:1px 6px;margin:1px 3px 1px 0;font-size:12px}
+.wip-badge{display:inline-block;margin-left:6px;padding:0 6px;border-radius:4px;font-size:11px;font-weight:700;background:#fff0d6;color:#b45309;border:1px solid #f5c27a;vertical-align:middle}
+.band.wip-card{border-color:#f0c27a;background:#fffaf0}
+.band.wip-card:hover,.band.wip-card.active{border-color:#d97706;background:#fef3c7}
+.wip-note{background:#fffbeb;border:1px solid #f5d99a;color:#92400e;border-radius:8px;padding:8px 12px;margin-bottom:12px;font-size:12px}
 .mini{width:100%;border-collapse:collapse;font-size:12px}
 .mini th,.mini td{padding:4px 8px;border-bottom:1px dashed var(--line)}
 .mini th{background:#eef3f8;position:static}
@@ -62,6 +66,7 @@ tbody tr.detail td{white-space:normal}
 <div class="card">
   <h2>枪种（点击卡片筛选）</h2>
   <div class="bands" id="bands"></div>
+  <div id="wipNote" class="wip-note" style="display:none">以下枪械的模型 / 贴图尚在制作中，当前为兼容版本，完整资源更新后自动生效。</div>
 </div>
 
 <div class="card">
@@ -99,7 +104,7 @@ tbody tr.detail td{white-space:normal}
 </div>
 
 <script>
-let DATA={guns:[],bands:[]}, expanded=new Set();
+let DATA={guns:[],bands:[]}, expanded=new Set(), wipOnly=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const typeLabel=t=>(DATA.bands.find(b=>b.type===t)||{}).label_zh||t;
@@ -108,6 +113,7 @@ function syncUrl(){
   const p=new URLSearchParams();
   if($('type').value)p.set('type',$('type').value);
   if($('q').value.trim())p.set('q',$('q').value.trim());
+  if(wipOnly)p.set('wip','1');
   const s=p.toString();
   history.replaceState(null,'',s?('?'+s):location.pathname);
 }
@@ -115,17 +121,24 @@ function readUrl(){
   const p=new URLSearchParams(location.search);
   if(p.has('type'))$('type').value=p.get('type');
   if(p.has('q'))$('q').value=p.get('q');
+  wipOnly=p.get('wip')==='1';
 }
 function renderBands(){
   const counts={}; DATA.guns.forEach(g=>counts[g.type]=(counts[g.type]||0)+1);
-  $('bands').innerHTML=DATA.bands.map(b=>
-    `<div class="band ${$('type').value===b.type?'active':''}" data-type="${esc(b.type)}">
+  const wipCount=DATA.guns.filter(g=>g.wip).length;
+  const wipCard=`<div class="band wip-card ${wipOnly?'active':''}" data-wip="1">
+      <div class="t">【WIP】 <span class="muted">制作中</span> · ${wipCount} 把</div>
+    </div>`;
+  $('bands').innerHTML=wipCard+DATA.bands.map(b=>
+    `<div class="band ${(!wipOnly&&$('type').value===b.type)?'active':''}" data-type="${esc(b.type)}">
       <div class="t">${esc(b.label_zh)} <span class="muted">${esc(b.label_en)}</span> · ${counts[b.type]||0} 把</div>
     </div>`).join('');
   document.querySelectorAll('.band').forEach(el=>el.onclick=()=>{
-    $('type').value=($('type').value===el.dataset.type)?'':el.dataset.type;
+    if(el.dataset.wip){wipOnly=!wipOnly;$('type').value='';}
+    else{wipOnly=false;$('type').value=($('type').value===el.dataset.type)?'':el.dataset.type;}
     syncUrl();renderBands();render();
   });
+  $('wipNote').style.display=wipOnly?'block':'none';
   const sel=$('type'),cur=sel.value;
   sel.innerHTML='<option value="">全部</option>'+DATA.bands.map(b=>`<option value="${esc(b.type)}">${esc(b.label_zh)}</option>`).join('');
   sel.value=cur;
@@ -143,6 +156,7 @@ function filtered(){
   const amin=$('amin').value!==''?parseFloat($('amin').value):null;
   const tier=$('tier').value;
   return DATA.guns.filter(g=>{
+    if(wipOnly&&!g.wip)return false;
     if(t&&g.type!==t)return false;
     if(q&&!(`${g.display_name||g.name_zh||g.name_en||''} ${allAmmoNames(g).join(' ')}`.toLowerCase().includes(q)))return false;
     if(dmin!==null&&!(g.damage>=dmin))return false;
@@ -172,7 +186,7 @@ function render(){
     const names=allAmmoNames(g);
     const shown=names.slice(0,3).map(n=>`<span class="ammo-tag">${esc(n)}</span>`).join('')+(names.length>3?`<span class="muted">等 ${names.length} 种</span>`:'');
     html+=`<tr>
-      <td><b>${esc(g.display_name||g.name_zh||g.name_en||'-')}</b></td>
+      <td><b>${esc(g.display_name||g.name_zh||g.name_en||'-')}</b>${g.wip?'<span class="wip-badge">WIP</span>':''}</td>
       <td><span class="pill ${typeClass(g.type)}">${esc(typeLabel(g.type))}</span></td>
       <td class="ammo-list" title="${esc(names.join('、'))}">${shown||'-'}</td>
       <td class="num">${esc(g.damage)}</td>
@@ -203,19 +217,19 @@ async function load(){
 }
 function exportCsv(){
   const list=filtered();
-  const head=['枪械名称','枪种','适配弹种','伤害','穿甲率','穿透','穿透等级','弹种数'];
+  const head=['枪械名称','枪种','适配弹种','伤害','穿甲率','穿透','穿透等级','弹种数','状态'];
   const lines=[head.join(',')].concat(list.map(g=>[
     g.display_name||g.name_zh||g.name_en||'',typeLabel(g.type),allAmmoNames(g).join('、'),
-    g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).length
+    g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).length,g.wip?'WIP':'已完成'
   ].map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')));
   const blob=new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='minedelta_gun_query.csv';a.click();URL.revokeObjectURL(a.href);
 }
 $('exportBtn').onclick=exportCsv;
-$('resetBtn').onclick=()=>{['q','type','dmin','dmax','amin','tier'].forEach(k=>$(k).value='');syncUrl();renderBands();render();};
+$('resetBtn').onclick=()=>{['q','type','dmin','dmax','amin','tier'].forEach(k=>$(k).value='');wipOnly=false;syncUrl();renderBands();render();};
 ['q','type','dmin','dmax','amin','tier'].forEach(k=>{
-  $(k).addEventListener('input',()=>{syncUrl();render();});
-  $(k).addEventListener('change',()=>{syncUrl();renderBands();render();});
+  $(k).addEventListener('input',()=>{if(k==='type')wipOnly=false;syncUrl();renderBands();render();});
+  $(k).addEventListener('change',()=>{if(k==='type')wipOnly=false;syncUrl();renderBands();render();});
 });
 readUrl();load();
 </script>
