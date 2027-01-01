@@ -172,7 +172,7 @@
           "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 8.54,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -2608,7 +2608,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -2699,7 +2699,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 8.51,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -2972,7 +2972,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9.0,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -3329,7 +3329,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.68,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -3420,7 +3420,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.41,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -4113,7 +4113,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -4369,7 +4369,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 8.65,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -4460,7 +4460,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 7,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -5074,7 +5074,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 8.72,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -6166,7 +6166,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -6713,7 +6713,7 @@
           "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 8.57,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -6804,7 +6804,7 @@
           "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.9,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -7033,7 +7033,7 @@
           "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 7,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -7406,7 +7406,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -7443,7 +7443,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 9,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -7653,7 +7653,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.55,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -9597,7 +9597,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 8.57,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -9909,7 +9909,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 5.6,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -9955,7 +9955,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 5.3,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -10101,7 +10101,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 8.6,
-          "armor_ignore": 0.2,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -10192,7 +10192,7 @@
           "ammo": "minedelta_ammo:9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.67,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
@@ -10311,7 +10311,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 5.28,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -10357,7 +10357,7 @@
           "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP 撕裂弹",
           "damage": 5.67,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 86
@@ -10385,7 +10385,7 @@
           "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.72,
-          "armor_ignore": 0.05,
+          "armor_ignore": 0.098,
           "pierce": 1,
           "penetration": 3,
           "speed": 112
