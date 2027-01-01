@@ -79,7 +79,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.33,
-      "armor_ignore": 0.08,
+      "armor_ignore": 0.3,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 10,
@@ -90,7 +90,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -99,7 +99,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -108,7 +108,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -117,7 +117,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -126,7 +126,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -135,7 +135,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -144,7 +144,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -316,7 +316,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.39,
-      "armor_ignore": 0.0,
+      "armor_ignore": 0.12,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -327,7 +327,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -336,7 +336,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -345,7 +345,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -354,7 +354,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -363,7 +363,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -372,7 +372,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -381,7 +381,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -2989,7 +2989,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.0,
-      "armor_ignore": 0.06,
+      "armor_ignore": 0.26,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 10,
@@ -3000,7 +3000,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -3009,7 +3009,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -3018,7 +3018,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -3027,7 +3027,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -3036,7 +3036,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -3045,7 +3045,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -3054,7 +3054,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -3071,7 +3071,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.2,
-      "armor_ignore": 0.06,
+      "armor_ignore": 0.26,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -3082,7 +3082,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -3091,7 +3091,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -3100,7 +3100,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -3109,7 +3109,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -3118,7 +3118,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -3127,7 +3127,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -3136,7 +3136,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -4607,7 +4607,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 2.87,
-      "armor_ignore": 0.04,
+      "armor_ignore": 0.21,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -4618,7 +4618,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -4627,7 +4627,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -4636,7 +4636,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -4645,7 +4645,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -4654,7 +4654,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -4663,7 +4663,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -4672,7 +4672,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -4972,7 +4972,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.46,
-      "armor_ignore": 0.04,
+      "armor_ignore": 0.21,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -4983,7 +4983,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -4992,7 +4992,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -5001,7 +5001,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -5010,7 +5010,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -5019,7 +5019,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -5028,7 +5028,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -5037,7 +5037,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -5746,7 +5746,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 2.87,
-      "armor_ignore": 0.04,
+      "armor_ignore": 0.21,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 9,
@@ -5757,7 +5757,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -5766,7 +5766,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -5775,7 +5775,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -5784,7 +5784,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -5793,7 +5793,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -5802,7 +5802,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -5811,7 +5811,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -6430,7 +6430,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.07,
-      "armor_ignore": 0.0,
+      "armor_ignore": 0.12,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -6441,7 +6441,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -6450,7 +6450,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -6459,7 +6459,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -6468,7 +6468,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -6477,7 +6477,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -6486,7 +6486,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -6495,7 +6495,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -6512,7 +6512,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.07,
-      "armor_ignore": 0.0,
+      "armor_ignore": 0.12,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -6523,7 +6523,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -6532,7 +6532,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -6541,7 +6541,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -6550,7 +6550,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -6559,7 +6559,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -6568,7 +6568,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -6577,7 +6577,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -7142,7 +7142,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.62,
-      "armor_ignore": 0.05,
+      "armor_ignore": 0.23,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 9,
@@ -7153,7 +7153,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -7162,7 +7162,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -7171,7 +7171,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -7180,7 +7180,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -7189,7 +7189,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -7198,7 +7198,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -7207,7 +7207,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -8565,7 +8565,7 @@
       "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 4.5,
-      "armor_ignore": 0.04,
+      "armor_ignore": 0.21,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -8576,7 +8576,7 @@
           "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 122
@@ -8585,7 +8585,7 @@
           "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.12,
           "pierce": 1,
           "penetration": 1,
           "speed": 126
@@ -8594,7 +8594,7 @@
           "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 150
@@ -8603,7 +8603,7 @@
           "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.064,
+          "armor_ignore": 0.26,
           "pierce": 1,
           "penetration": 5,
           "speed": 100
@@ -8612,7 +8612,7 @@
           "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 95
@@ -8621,7 +8621,7 @@
           "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.016,
+          "armor_ignore": 0.15,
           "pierce": 1,
           "penetration": 2,
           "speed": 122
@@ -8630,7 +8630,7 @@
           "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP 撕裂弹",
           "damage": 2.5,
-          "armor_ignore": 0.0,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 122
@@ -9543,7 +9543,7 @@
       "ammo": "minedelta_ammo:md_2070_75",
       "base_ammo_name": "20/70 7.5毫米鹿弹",
       "damage": 2.5,
-      "armor_ignore": 0.0,
+      "armor_ignore": 0.12,
       "pierce": 1,
       "penetration": null,
       "bullet_amount": 8,
@@ -9554,7 +9554,7 @@
           "ammo": "minedelta_ammo:md_2070_flechette",
           "name": "20/70 箭形弹",
           "damage": 2.5,
-          "armor_ignore": 0.048,
+          "armor_ignore": 0.22,
           "pierce": 1,
           "penetration": 4,
           "speed": 117
@@ -9563,7 +9563,7 @@
           "ammo": "minedelta_ammo:md_2070_6u",
           "name": "Poleva-6u 20/70独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.032,
+          "armor_ignore": 0.18,
           "pierce": 1,
           "penetration": 3,
           "speed": 130
@@ -9572,7 +9572,7 @@
           "ammo": "minedelta_ammo:md_2070_tss",
           "name": "20/70 TSS 穿甲独头弹",
           "damage": 2.5,
-          "armor_ignore": 0.08,
+          "armor_ignore": 0.3,
           "pierce": 1,
           "penetration": 6,
           "speed": 141
