@@ -174,7 +174,7 @@ function detailHtml(x){
       <h3>${esc(x.full_name||nm(x))}</h3>
       <div class="stats">
         <div class="stat"><span class="k">形式</span><span class="v">${esc(x.kind||'')}</span></div>
-        <div class="stat"><span class="k">${isMod?'适用基础枪':'枪种'}</span><span class="v">${esc(isMod?(x.gun_name||'-'):(x.gun_type_zh||''))}</span></div>
+        <div class="stat"><span class="k">${isMod?'适用基础枪':'基础枪'}</span><span class="v">${esc(isMod?(x.gun_name||'-'):'无')}</span></div>
         <div class="stat"><span class="k">枪种</span><span class="v">${esc(x.gun_type_zh||'')}</span></div>
         <div class="stat"><span class="k">获取方式</span><span class="v">${isMod?'安装到基础枪模块槽':'独立枪械（无配方）'}</span></div>
       </div>
