@@ -2560,8 +2560,8 @@
       "name_zh": "截短型 M700 狙击步枪",
       "name_en": "",
       "type": "sniper",
-      "ammo": "minedelta_ammo:30_06_m2_ap",
-      "base_ammo_name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+      "ammo": "minedelta_ammo:md_762x51_m80",
+      "base_ammo_name": "7.62x51毫米 M80",
       "damage": 12.5,
       "armor_ignore": 0.65,
       "pierce": 3,
@@ -2571,13 +2571,76 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:30_06_m2_ap",
-          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
-          "damage": 16.0,
+          "ammo": "minedelta_ammo:md_762x51_fmj",
+          "name": "7.62x51毫米 BPZ FMJ",
+          "damage": 12.1,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 346
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m61",
+          "name": "7.62x51毫米 M61",
+          "damage": 18.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 344
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m62",
+          "name": "7.62x51毫米 M62",
+          "damage": 13.9,
+          "armor_ignore": 0.67,
+          "pierce": 4,
+          "penetration": 3,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80",
+          "name": "7.62x51毫米 M80",
+          "damage": 13.7,
+          "armor_ignore": 0.73,
+          "pierce": 4,
+          "penetration": 4,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
+          "name": "7.62x51毫米 M80A1",
+          "damage": 15.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m993",
+          "name": "7.62x51毫米 M993",
+          "damage": 17.6,
+          "armor_ignore": 0.85,
+          "pierce": 5,
+          "penetration": 6,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_sp",
+          "name": "7.62x51毫米 TPZ SP",
+          "damage": 12.2,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 334
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_un",
+          "name": "7.62x51毫米 Ultra Nosler",
+          "damage": 12.0,
           "armor_ignore": 0.55,
           "pierce": 3,
-          "penetration": 3,
-          "speed": 400
+          "penetration": 1,
+          "speed": 334
         }
       ]
     },
@@ -2587,8 +2650,8 @@
       "name_zh": "旋风型 M700 狙击步枪",
       "name_en": "",
       "type": "sniper",
-      "ammo": "minedelta_ammo:30_06_m2_ap",
-      "base_ammo_name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+      "ammo": "minedelta_ammo:md_762x51_m80",
+      "base_ammo_name": "7.62x51毫米 M80",
       "damage": 12.5,
       "armor_ignore": 0.65,
       "pierce": 3,
@@ -2598,13 +2661,76 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:30_06_m2_ap",
-          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
-          "damage": 16.0,
+          "ammo": "minedelta_ammo:md_762x51_fmj",
+          "name": "7.62x51毫米 BPZ FMJ",
+          "damage": 12.1,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 346
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m61",
+          "name": "7.62x51毫米 M61",
+          "damage": 18.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 344
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m62",
+          "name": "7.62x51毫米 M62",
+          "damage": 13.9,
+          "armor_ignore": 0.67,
+          "pierce": 4,
+          "penetration": 3,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80",
+          "name": "7.62x51毫米 M80",
+          "damage": 13.7,
+          "armor_ignore": 0.73,
+          "pierce": 4,
+          "penetration": 4,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
+          "name": "7.62x51毫米 M80A1",
+          "damage": 15.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m993",
+          "name": "7.62x51毫米 M993",
+          "damage": 17.6,
+          "armor_ignore": 0.85,
+          "pierce": 5,
+          "penetration": 6,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_sp",
+          "name": "7.62x51毫米 TPZ SP",
+          "damage": 12.2,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 334
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_un",
+          "name": "7.62x51毫米 Ultra Nosler",
+          "damage": 12.0,
           "armor_ignore": 0.55,
           "pierce": 3,
-          "penetration": 3,
-          "speed": 400
+          "penetration": 1,
+          "speed": 334
         }
       ]
     },
@@ -4981,8 +5107,8 @@
       "name_zh": "M700 狙击步枪",
       "name_en": "M700 Sniper Rifle",
       "type": "sniper",
-      "ammo": "minedelta_ammo:30_06_m2_ap",
-      "base_ammo_name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+      "ammo": "minedelta_ammo:md_762x51_m80",
+      "base_ammo_name": "7.62x51毫米 M80",
       "damage": 13.6,
       "armor_ignore": 0.61,
       "pierce": 3,
@@ -4992,13 +5118,76 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:30_06_m2_ap",
-          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
-          "damage": 16.0,
+          "ammo": "minedelta_ammo:md_762x51_fmj",
+          "name": "7.62x51毫米 BPZ FMJ",
+          "damage": 12.1,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 346
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m61",
+          "name": "7.62x51毫米 M61",
+          "damage": 18.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 344
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m62",
+          "name": "7.62x51毫米 M62",
+          "damage": 13.9,
+          "armor_ignore": 0.67,
+          "pierce": 4,
+          "penetration": 3,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80",
+          "name": "7.62x51毫米 M80",
+          "damage": 13.7,
+          "armor_ignore": 0.73,
+          "pierce": 4,
+          "penetration": 4,
+          "speed": 340
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
+          "name": "7.62x51毫米 M80A1",
+          "damage": 15.0,
+          "armor_ignore": 0.79,
+          "pierce": 5,
+          "penetration": 5,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_m993",
+          "name": "7.62x51毫米 M993",
+          "damage": 17.6,
+          "armor_ignore": 0.85,
+          "pierce": 5,
+          "penetration": 6,
+          "speed": 372
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_sp",
+          "name": "7.62x51毫米 TPZ SP",
+          "damage": 12.2,
+          "armor_ignore": 0.61,
+          "pierce": 3,
+          "penetration": 2,
+          "speed": 334
+        },
+        {
+          "ammo": "minedelta_ammo:md_762x51_un",
+          "name": "7.62x51毫米 Ultra Nosler",
+          "damage": 12.0,
           "armor_ignore": 0.55,
           "pierce": 3,
-          "penetration": 3,
-          "speed": 400
+          "penetration": 1,
+          "speed": 334
         }
       ]
     },
