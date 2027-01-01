@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minedelta 枪械数据查询</title>
+<title>Minedelta 数据库</title>
 <style>
 :root{--bg:#f8f9fb;--card:#fff;--ink:#18181b;--muted:#71717a;--line:#e4e4e7;--soft:#f4f4f5;--accent:#18181b;--orange:#d97706;--orange-bg:#fffbeb;--orange-line:#fcd34d}
 *{box-sizing:border-box}
@@ -67,7 +67,7 @@ footer{max-width:1200px;margin:0 auto;padding:0 20px 30px;color:var(--muted);fon
 <body>
 <header>
   <div class="hd">
-    <h1>Minedelta 枪械数据查询</h1>
+    <h1>Minedelta 数据库</h1>
     <div class="crumb"><span>图鉴</span><span id="crumbCur">枪械</span></div>
     <nav class="tabs" id="tabs"></nav>
   </div>
@@ -94,7 +94,8 @@ footer{max-width:1200px;margin:0 auto;padding:0 20px 30px;color:var(--muted);fon
 <script>
 const TABS=[{id:'gun',label:'枪械图鉴',short:'枪械',file:'gun_data.json',key:'guns',ph:'搜索枪械...'},
             {id:'attachment',label:'配件图鉴',short:'配件',file:'attachment_data.json',key:'attachments',ph:'搜索配件...'},
-            {id:'ammo',label:'弹药图鉴',short:'弹药',file:'ammo_data.json',key:'ammos',ph:'搜索弹药...'}];
+            {id:'ammo',label:'弹药图鉴',short:'弹药',file:'ammo_data.json',key:'ammos',ph:'搜索弹药...'},
+            {id:'collectible',label:'收集品',short:'收集品',file:'collectible_data.json',key:'collectibles',ph:'搜索收集品...'}];
 const TYPE_ZH={rifle:'步枪',pistol:'手枪',smg:'冲锋枪',shotgun:'霰弹枪',sniper:'狙击步枪',mg:'机枪',dmr:'射手步枪',rpg:'火箭筒',
                scope:'瞄具',grip:'握把',muzzle:'枪口',extended_mag:'弹匣',stock:'枪托',laser:'激光'};
 const DATA={}, $=id=>document.getElementById(id);
@@ -119,9 +120,9 @@ function renderFilters(){
   const items=list();
   let opts=[];
   if(tab==='gun'){const s=new Set(items.map(x=>TYPE_ZH[x.type]||x.type));opts=[...s].sort();}
-  else if(tab==='attachment'){const s=new Set(items.map(x=>x.type));opts=[...s].sort();}
+  else if(tab==='attachment'||tab==='collectible'){const s=new Set(items.map(x=>x.type));opts=[...s].sort();}
   else {const s=new Set(items.map(x=>x.caliber));opts=[...s].sort().slice(0,60);}
-  $('type').innerHTML='<option value="">'+({gun:'全部枪种',attachment:'全部类型',ammo:'全部口径'}[tab])+'</option>'+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
+  $('type').innerHTML='<option value="">'+({gun:'全部枪种',attachment:'全部类型',ammo:'全部口径',collectible:'全部类型'}[tab])+'</option>'+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
   $('type').style.display=opts.length?'':'none';
   $('tier').style.display=tab==='ammo'?'':'none';
   $('wipBtn').style.display=(tab==='gun'||tab==='attachment')?'':'none';
@@ -131,7 +132,7 @@ function filtered(){
   const q=$('q').value.trim().toLowerCase(), ty=$('type').value, tr=$('tier').value;
   return list().filter(x=>{
     if(q&&!((x.name||'')+' '+(x.type||'')+' '+(x.caliber||'')+' '+((x.ammo_types||[]).map(a=>a.name).join(' '))).toLowerCase().includes(q))return false;
-    if(ty){const v=tab==='gun'?(TYPE_ZH[x.type]||x.type):tab==='attachment'?x.type:x.caliber;if(v!==ty)return false;}
+    if(ty){const v=tab==='gun'?(TYPE_ZH[x.type]||x.type):(tab==='attachment'||tab==='collectible')?x.type:x.caliber;if(v!==ty)return false;}
     if(tr&&String(x.tier)!==tr)return false;
     if(wipOnly&&!x.wip)return false;
     return true;
@@ -154,6 +155,15 @@ function detailHtml(x){
       ${ats.length?`<table><thead><tr><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>弹速</th></tr></thead><tbody>
         ${ats.map(a=>`<tr><td>${esc(a.name||'')}</td><td><span class="badge T${esc(a.penetration)}">T${esc(a.penetration)}</span></td><td class="num">${fmt(a.damage)}</td><td class="num">${fmt(a.armor_ignore)}</td><td class="num">${fmt(a.pierce)}</td><td class="num">${fmt(a.speed)}</td></tr>`).join('')}
       </tbody></table>`:''}
+    </div>`;
+  }
+  if(tab==='collectible'){
+    return `<div class="detail">
+      <h3>${esc(x.name||'')}</h3>
+      <div class="stats">
+        <div class="stat"><span class="k">类型</span><span class="v">${esc(x.type||'')}</span></div>
+        <div class="stat"><span class="k">获取方式</span><span class="v">仅限收集获得</span></div>
+      </div>
     </div>`;
   }
   if(tab==='attachment'){
@@ -184,7 +194,7 @@ function render(){
   $('summary').textContent=`共 ${rows.length} 条`;
   const parts=[];
   rows.forEach((x,i)=>{
-    const k=keyOf(x,i), sub=tab==='gun'?(TYPE_ZH[x.type]||x.type)+` · ${(x.ammo_types||[]).length} 种弹`:tab==='attachment'?x.type:(x.caliber||'');
+    const k=keyOf(x,i), sub=tab==='gun'?(TYPE_ZH[x.type]||x.type)+` · ${(x.ammo_types||[]).length} 种弹`:(tab==='attachment'||tab==='collectible')?x.type:(x.caliber||'');
     const badge=(tab==='ammo'?`<span class="badge T${esc(x.tier)}">T${esc(x.tier)}</span>`:'')+(x.wip?'<span class="badge wip">WIP</span>':'');
     parts.push(`<div class="card ${x.wip?'wip':''} ${openKey===k?'open':''}" data-k="${esc(k)}" data-i="${i}">
       <div class="icon">${x.icon?`<img src="${x.icon}" alt="">`:''}</div>
@@ -201,6 +211,7 @@ function exportCsv(){
   if(tab==='gun'){head=['枪械名称','枪种','伤害','穿甲率','穿透','穿透等级','适配弹种','状态'];
     body=rows.map(g=>[g.name,TYPE_ZH[g.type]||g.type,g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成']);}
   else if(tab==='attachment'){head=['配件名称','类型','状态','可制作'];body=rows.map(a=>[a.name,a.type,a.wip?'WIP':'已完成',a.craftable?'是':'否']);}
+  else if(tab==='collectible'){head=['收集品名称','类型','获取方式'];body=rows.map(a=>[a.name,a.type,'仅限收集获得']);}
   else {head=['弹药名称','口径','等级','伤害','穿甲率','穿透','弹速','可制作'];body=rows.map(a=>[a.name,a.caliber,'T'+a.tier,a.damage,a.armor_ignore,a.pierce,a.speed,a.craftable?'是':'否']);}
   const csv='\ufeff'+[head,...body].map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
