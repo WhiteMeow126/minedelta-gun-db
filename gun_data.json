@@ -5624,24 +5624,78 @@
       "name_zh": "M7 突击步枪",
       "name_en": "",
       "type": "rifle",
-      "ammo": "minedelta_ammo:300blk_110_vmax",
-      "base_ammo_name": ".300 BLK 110格令 V-Max",
-      "damage": 7.13,
-      "armor_ignore": 0.29,
+      "ammo": "minedelta_ammo:md_68x51_m13",
+      "base_ammo_name": "6.8x51毫米 M13 普通弹",
+      "damage": 7.28,
+      "armor_ignore": 0.33,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 3,
       "bullet_amount": 1,
       "rpm": 1000,
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:300blk_110_vmax",
-          "name": ".300 BLK 110格令 V-Max",
-          "damage": 7.87,
-          "armor_ignore": 0.3,
+          "ammo": "minedelta_ammo:md_68x51_training",
+          "name": "6.8x51毫米 训练弹",
+          "damage": 7.0,
+          "armor_ignore": 0.25,
+          "pierce": 1,
+          "penetration": 1,
+          "speed": 290
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_fury",
+          "name": "6.8x51毫米 .277 FURY 普通弹",
+          "damage": 7.13,
+          "armor_ignore": 0.29,
+          "pierce": 1,
+          "penetration": 2,
+          "speed": 320
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_fury_hp",
+          "name": "6.8x51毫米 .277 FURY 空尖弹",
+          "damage": 7.48,
+          "armor_ignore": 0.31,
           "pierce": 1,
           "penetration": 3,
-          "speed": 280
+          "speed": 320
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_m13",
+          "name": "6.8x51毫米 M13 普通弹",
+          "damage": 7.28,
+          "armor_ignore": 0.33,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 345
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_m13_tracer",
+          "name": "6.8x51毫米 M13 曳光弹",
+          "damage": 7.48,
+          "armor_ignore": 0.37,
+          "pierce": 2,
+          "penetration": 4,
+          "speed": 345
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_xm1160",
+          "name": "6.8x51毫米 XM1160 穿甲弹",
+          "damage": 7.67,
+          "armor_ignore": 0.41,
+          "pierce": 2,
+          "penetration": 5,
+          "speed": 355
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_xm1170",
+          "name": "6.8x51毫米 XM1170 穿甲曳光弹",
+          "damage": 7.87,
+          "armor_ignore": 0.45,
+          "pierce": 2,
+          "penetration": 6,
+          "speed": 355
         }
       ],
       "wip": false
@@ -6126,24 +6180,78 @@
       "name_zh": "MCX Spear lt 突击步枪",
       "name_en": "MCX Spear LT",
       "type": "rifle",
-      "ammo": "minedelta_ammo:300blk_110_vmax",
-      "base_ammo_name": ".300 BLK 110格令 V-Max",
-      "damage": 7.5,
-      "armor_ignore": 0.29,
+      "ammo": "minedelta_ammo:md_68x51_m13",
+      "base_ammo_name": "6.8x51毫米 M13 普通弹",
+      "damage": 7.66,
+      "armor_ignore": 0.33,
       "pierce": 1,
-      "penetration": null,
+      "penetration": 3,
       "bullet_amount": 1,
       "rpm": 1000,
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:300blk_110_vmax",
-          "name": ".300 BLK 110格令 V-Max",
-          "damage": 8.28,
-          "armor_ignore": 0.3,
+          "ammo": "minedelta_ammo:md_68x51_training",
+          "name": "6.8x51毫米 训练弹",
+          "damage": 7.35,
+          "armor_ignore": 0.25,
+          "pierce": 1,
+          "penetration": 1,
+          "speed": 290
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_fury",
+          "name": "6.8x51毫米 .277 FURY 普通弹",
+          "damage": 7.5,
+          "armor_ignore": 0.29,
+          "pierce": 1,
+          "penetration": 2,
+          "speed": 320
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_fury_hp",
+          "name": "6.8x51毫米 .277 FURY 空尖弹",
+          "damage": 7.86,
+          "armor_ignore": 0.31,
           "pierce": 1,
           "penetration": 3,
-          "speed": 280
+          "speed": 320
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_m13",
+          "name": "6.8x51毫米 M13 普通弹",
+          "damage": 7.66,
+          "armor_ignore": 0.33,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 345
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_m13_tracer",
+          "name": "6.8x51毫米 M13 曳光弹",
+          "damage": 7.86,
+          "armor_ignore": 0.37,
+          "pierce": 2,
+          "penetration": 4,
+          "speed": 345
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_xm1160",
+          "name": "6.8x51毫米 XM1160 穿甲弹",
+          "damage": 8.07,
+          "armor_ignore": 0.41,
+          "pierce": 2,
+          "penetration": 5,
+          "speed": 355
+        },
+        {
+          "ammo": "minedelta_ammo:md_68x51_xm1170",
+          "name": "6.8x51毫米 XM1170 穿甲曳光弹",
+          "damage": 8.28,
+          "armor_ignore": 0.45,
+          "pierce": 2,
+          "penetration": 6,
+          "speed": 355
         }
       ],
       "wip": false
