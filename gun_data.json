@@ -508,7 +508,17 @@
       "bullet_amount": 1,
       "rpm": 171,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:338_lapua_scenar",
+          "name": ".338 拉普阿 Scenar 250格令 OTM",
+          "damage": 18.0,
+          "armor_ignore": 0.65,
+          "pierce": 4,
+          "penetration": 3,
+          "speed": 420
+        }
+      ]
     },
     {
       "id": "ak101",
@@ -2559,7 +2569,17 @@
       "bullet_amount": 1,
       "rpm": 240,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:30_06_m2_ap",
+          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+          "damage": 16.0,
+          "armor_ignore": 0.55,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "cyclone_m700",
@@ -2576,7 +2596,17 @@
       "bullet_amount": 1,
       "rpm": 180,
       "ammo_amount": 20,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:30_06_m2_ap",
+          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+          "damage": 16.0,
+          "armor_ignore": 0.55,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "cz75",
@@ -2881,7 +2911,17 @@
       "bullet_amount": 1,
       "rpm": 350,
       "ammo_amount": 9,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:357mag_magnum_hp",
+          "name": ".357 马格南 空尖弹",
+          "damage": 8.0,
+          "armor_ignore": 0.25,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 240
+        }
+      ]
     },
     {
       "id": "deagle_l6",
@@ -3726,7 +3766,17 @@
       "bullet_amount": 1,
       "rpm": 350,
       "ammo_amount": 20,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:30_06_m2_ap",
+          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+          "damage": 16.0,
+          "armor_ignore": 0.55,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "hk416d",
@@ -4058,7 +4108,17 @@
       "bullet_amount": 1,
       "rpm": 180,
       "ammo_amount": 10,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:50bmg_m33",
+          "name": ".50 BMG M33 曳光弹",
+          "damage": 18.0,
+          "armor_ignore": 0.8,
+          "pierce": 5,
+          "penetration": 3,
+          "speed": 500
+        }
+      ]
     },
     {
       "id": "kar98",
@@ -4075,7 +4135,17 @@
       "bullet_amount": 1,
       "rpm": 250,
       "ammo_amount": 4,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:792x57_mauser_s",
+          "name": "7.92x57 毛瑟 S 尖弹",
+          "damage": 17.0,
+          "armor_ignore": 0.5,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "lonetrail",
@@ -4092,7 +4162,17 @@
       "bullet_amount": 1,
       "rpm": 90,
       "ammo_amount": 1,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:30_06_m2_ap",
+          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+          "damage": 16.0,
+          "armor_ignore": 0.55,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "m1014",
@@ -4190,7 +4270,17 @@
       "bullet_amount": 1,
       "rpm": 400,
       "ammo_amount": 10,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:50bmg_m33",
+          "name": ".50 BMG M33 曳光弹",
+          "damage": 18.0,
+          "armor_ignore": 0.8,
+          "pierce": 5,
+          "penetration": 3,
+          "speed": 500
+        }
+      ]
     },
     {
       "id": "m16a1",
@@ -4873,7 +4963,17 @@
       "bullet_amount": 1,
       "rpm": 1000,
       "ammo_amount": 20,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:300blk_110_vmax",
+          "name": ".300 BLK 110格令 V-Max",
+          "damage": 8.0,
+          "armor_ignore": 0.3,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 280
+        }
+      ]
     },
     {
       "id": "m700",
@@ -4890,7 +4990,17 @@
       "bullet_amount": 1,
       "rpm": 180,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:30_06_m2_ap",
+          "name": ".30-06 斯普林菲尔德 M2 穿甲弹",
+          "damage": 16.0,
+          "armor_ignore": 0.55,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 400
+        }
+      ]
     },
     {
       "id": "m870",
@@ -5168,7 +5278,17 @@
       "bullet_amount": 1,
       "rpm": 151,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:50bmg_m33",
+          "name": ".50 BMG M33 曳光弹",
+          "damage": 18.0,
+          "armor_ignore": 0.8,
+          "pierce": 5,
+          "penetration": 3,
+          "speed": 500
+        }
+      ]
     },
     {
       "id": "m9a4",
@@ -5275,7 +5395,17 @@
       "bullet_amount": 1,
       "rpm": 1000,
       "ammo_amount": 30,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:300blk_110_vmax",
+          "name": ".300 BLK 110格令 V-Max",
+          "damage": 8.0,
+          "armor_ignore": 0.3,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 280
+        }
+      ]
     },
     {
       "id": "minigun",
@@ -6084,7 +6214,17 @@
       "bullet_amount": 1,
       "rpm": 151,
       "ammo_amount": 10,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:338_lapua_scenar",
+          "name": ".338 拉普阿 Scenar 250格令 OTM",
+          "damage": 18.0,
+          "armor_ignore": 0.65,
+          "pierce": 4,
+          "penetration": 3,
+          "speed": 420
+        }
+      ]
     },
     {
       "id": "negev",
@@ -6866,7 +7006,17 @@
       "bullet_amount": 1,
       "rpm": 200,
       "ammo_amount": 6,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:357mag_magnum_hp",
+          "name": ".357 马格南 空尖弹",
+          "damage": 8.0,
+          "armor_ignore": 0.25,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 240
+        }
+      ]
     },
     {
       "id": "rpg7",
@@ -6883,7 +7033,17 @@
       "bullet_amount": 1,
       "rpm": 150,
       "ammo_amount": 1,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:rpg7_pg7vl",
+          "name": "RPG-7 PG-7VL 火箭弹",
+          "damage": 25.0,
+          "armor_ignore": 0.1,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 120
+        }
+      ]
     },
     {
       "id": "rpk",
@@ -7593,7 +7753,17 @@
       "bullet_amount": 1,
       "rpm": 90,
       "ammo_amount": 1,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:45_70_gov_fmj",
+          "name": ".45-70 政府型 FMJ",
+          "damage": 17.0,
+          "armor_ignore": 0.5,
+          "pierce": 3,
+          "penetration": 3,
+          "speed": 330
+        }
+      ]
     },
     {
       "id": "sr2m",
@@ -7970,7 +8140,17 @@
       "bullet_amount": 1,
       "rpm": 220,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:md_22lr",
+          "name": ".22LR 边缘发火弹",
+          "damage": null,
+          "armor_ignore": null,
+          "pierce": null,
+          "penetration": null,
+          "speed": null
+        }
+      ]
     },
     {
       "id": "svd",
@@ -8167,7 +8347,17 @@
       "bullet_amount": 1,
       "rpm": 120,
       "ammo_amount": 5,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:500mag_sw_hp",
+          "name": ".500 S&W 马格南 空尖弹",
+          "damage": 9.0,
+          "armor_ignore": 0.3,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 260
+        }
+      ]
     },
     {
       "id": "taurus943",
@@ -8184,7 +8374,17 @@
       "bullet_amount": 1,
       "rpm": 200,
       "ammo_amount": 8,
-      "ammo_types": []
+      "ammo_types": [
+        {
+          "ammo": "minedelta_ammo:22wmr_hp",
+          "name": ".22 WMR 空尖弹",
+          "damage": 6.5,
+          "armor_ignore": 0.1,
+          "pierce": 1,
+          "penetration": 3,
+          "speed": 220
+        }
+      ]
     },
     {
       "id": "tec_9",
