@@ -76,7 +76,7 @@
       "name_zh": "伯莱塔 686 双管霰弹枪",
       "name_en": "",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.33,
       "armor_ignore": 0.08,
@@ -87,7 +87,7 @@
       "ammo_amount": 2,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -96,7 +96,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -105,7 +105,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -114,7 +114,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -123,7 +123,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -132,7 +132,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -141,7 +141,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -150,7 +150,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -166,7 +166,7 @@
       "name_zh": "QSZ92G 9x19 手枪",
       "name_en": "QSZ92G 9x19 pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_9x19_pso",
+      "ammo": "minedelta_ammo:md_9x19_pso",
       "base_ammo_name": "9x19毫米 PSO gzh",
       "damage": 6.7,
       "armor_ignore": 0.23,
@@ -177,7 +177,7 @@
       "ammo_amount": 15,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x19_rip",
+          "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -186,7 +186,7 @@
           "speed": 112
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_qm",
+          "ammo": "minedelta_ammo:md_9x19_qm",
           "name": "9x19毫米 QuakeMaker",
           "damage": 8.4,
           "armor_ignore": 0.23,
@@ -195,7 +195,7 @@
           "speed": 85
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_cci",
+          "ammo": "minedelta_ammo:md_9x19_cci",
           "name": "9x19毫米 Luger CCI",
           "damage": 8.4,
           "armor_ignore": 0.23,
@@ -204,7 +204,7 @@
           "speed": 123
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_gt",
+          "ammo": "minedelta_ammo:md_9x19_gt",
           "name": "9x19毫米 绿色曳光弹",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -213,7 +213,7 @@
           "speed": 107
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_m882",
+          "ammo": "minedelta_ammo:md_9x19_m882",
           "name": "9x19毫米 FMJ M882",
           "damage": 7.2,
           "armor_ignore": 0.29,
@@ -222,7 +222,7 @@
           "speed": 113
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_pst",
+          "ammo": "minedelta_ammo:md_9x19_pst",
           "name": "9x19毫米 Pst gzh",
           "damage": 6.6,
           "armor_ignore": 0.32,
@@ -231,7 +231,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_ap63",
+          "ammo": "minedelta_ammo:md_9x19_ap63",
           "name": "9x19毫米 AP 6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
@@ -240,7 +240,7 @@
           "speed": 115
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_7n31",
+          "ammo": "minedelta_ammo:md_9x19_7n31",
           "name": "9x19毫米 7N31",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -328,7 +328,7 @@
       "name_zh": "AA12 霰弹枪",
       "name_en": "AA12 Shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.39,
       "armor_ignore": 0.0,
@@ -339,7 +339,7 @@
       "ammo_amount": 8,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -348,7 +348,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -357,7 +357,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -366,7 +366,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -375,7 +375,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -384,7 +384,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -393,7 +393,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -402,7 +402,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -418,7 +418,7 @@
       "name_zh": "ADAR 2-15 .223 卡宾枪",
       "name_en": "ADAR 2-15 .223 Carbine",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.3,
       "armor_ignore": 0.25,
@@ -429,7 +429,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -438,7 +438,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -447,7 +447,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -456,7 +456,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -465,7 +465,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -474,7 +474,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -483,7 +483,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -492,7 +492,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -501,7 +501,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -510,7 +510,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -543,7 +543,7 @@
       "name_zh": "AK-101 5.56X45 突击步枪",
       "name_en": "AK-101 5.56X45 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -554,7 +554,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -563,7 +563,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -572,7 +572,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -581,7 +581,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -590,7 +590,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -599,7 +599,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -608,7 +608,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -617,7 +617,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -626,7 +626,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -635,7 +635,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -651,7 +651,7 @@
       "name_zh": "AK-102 5.56X45 突击步枪",
       "name_en": "AK-102 5.56X45 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -662,7 +662,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -671,7 +671,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -680,7 +680,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -689,7 +689,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -698,7 +698,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -707,7 +707,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -716,7 +716,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -725,7 +725,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -734,7 +734,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -743,7 +743,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -759,7 +759,7 @@
       "name_zh": "AK-103 7.62X39 突击步枪",
       "name_en": "AK-103 7.62X39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_hp",
+      "ammo": "minedelta_ammo:md_762x39_hp",
       "base_ammo_name": "7.62x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.27,
@@ -770,7 +770,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -779,7 +779,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -788,7 +788,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -797,7 +797,7 @@
           "speed": 188
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -806,7 +806,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -815,7 +815,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -824,7 +824,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -833,7 +833,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -849,7 +849,7 @@
       "name_zh": "AK-104 7.62X39 突击步枪",
       "name_en": "AK-104 7.62X39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_hp",
+      "ammo": "minedelta_ammo:md_762x39_hp",
       "base_ammo_name": "7.62x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.27,
@@ -860,7 +860,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -869,7 +869,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -878,7 +878,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -887,7 +887,7 @@
           "speed": 188
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -896,7 +896,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -905,7 +905,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -914,7 +914,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -923,7 +923,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -939,7 +939,7 @@
       "name_zh": "AK-105 5.45X39 突击步枪",
       "name_en": "AK-105 5.45X39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_hp",
+      "ammo": "minedelta_ammo:md_545x39_hp",
       "base_ammo_name": "5.45x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -950,7 +950,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -959,7 +959,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -968,7 +968,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -977,7 +977,7 @@
           "speed": 189
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -986,7 +986,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -995,7 +995,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1004,7 +1004,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1013,7 +1013,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1022,7 +1022,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1031,7 +1031,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1040,7 +1040,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1049,7 +1049,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1065,7 +1065,7 @@
       "name_zh": "AK-107 5.45X39 突击步枪",
       "name_en": "AK-107 5.45X39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_hp",
+      "ammo": "minedelta_ammo:md_545x39_hp",
       "base_ammo_name": "5.45x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -1076,7 +1076,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1085,7 +1085,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1094,7 +1094,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1103,7 +1103,7 @@
           "speed": 189
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1112,7 +1112,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1121,7 +1121,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1130,7 +1130,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1139,7 +1139,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1148,7 +1148,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1157,7 +1157,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1166,7 +1166,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1175,7 +1175,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1191,7 +1191,7 @@
       "name_zh": "AK-12 突击步枪",
       "name_en": "AK-12 Assault Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_ps",
+      "ammo": "minedelta_ammo:md_545x39_ps",
       "base_ammo_name": "5.45x39毫米 PS",
       "damage": 7.22,
       "armor_ignore": 0.31,
@@ -1202,7 +1202,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1211,7 +1211,7 @@
           "speed": 365
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1220,7 +1220,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1229,7 +1229,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1238,7 +1238,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1247,7 +1247,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1256,7 +1256,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_hp",
+          "ammo": "minedelta_ammo:md_545x39_hp",
           "name": "5.45x39毫米 HP",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1265,7 +1265,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1274,7 +1274,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1283,7 +1283,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1292,7 +1292,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1301,7 +1301,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1310,7 +1310,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1326,7 +1326,7 @@
       "name_zh": "AKM 突击步枪",
       "name_en": "AKM",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 7.31,
       "armor_ignore": 0.31,
@@ -1337,7 +1337,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -1346,7 +1346,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -1355,7 +1355,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -1364,7 +1364,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -1373,7 +1373,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -1382,7 +1382,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -1391,7 +1391,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -1400,7 +1400,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -1409,7 +1409,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -1425,7 +1425,7 @@
       "name_zh": "AK-50 .50 BMG 反器材步枪",
       "name_en": "AK-50 .50 BMG anti-materiel rifle",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_127x99_hp",
+      "ammo": "minedelta_ammo:md_127x99_hp",
       "base_ammo_name": ".50 BMG HP",
       "damage": 14.4,
       "armor_ignore": 0.59,
@@ -1436,7 +1436,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_127x99_hp",
+          "ammo": "minedelta_ammo:md_127x99_hp",
           "name": ".50 BMG HP",
           "damage": 15.0,
           "armor_ignore": 0.55,
@@ -1445,7 +1445,7 @@
           "speed": 357
         },
         {
-          "ammo": "minedelta_ammo:eft_127x99_m21",
+          "ammo": "minedelta_ammo:md_127x99_m21",
           "name": ".50 BMG M21",
           "damage": 15.0,
           "armor_ignore": 0.67,
@@ -1454,7 +1454,7 @@
           "speed": 348
         },
         {
-          "ammo": "minedelta_ammo:eft_127x99_m33",
+          "ammo": "minedelta_ammo:md_127x99_m33",
           "name": ".50 BMG M33",
           "damage": 15.0,
           "armor_ignore": 0.73,
@@ -1463,7 +1463,7 @@
           "speed": 365
         },
         {
-          "ammo": "minedelta_ammo:eft_127x99_m903",
+          "ammo": "minedelta_ammo:md_127x99_m903",
           "name": ".50 BMG M903 SLAP",
           "damage": 15.0,
           "armor_ignore": 0.85,
@@ -1479,7 +1479,7 @@
       "name_zh": "AK-74M 突击步枪",
       "name_en": "AK-74M",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_ps",
+      "ammo": "minedelta_ammo:md_545x39_ps",
       "base_ammo_name": "5.45x39毫米 PS",
       "damage": 7.25,
       "armor_ignore": 0.29,
@@ -1490,7 +1490,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1499,7 +1499,7 @@
           "speed": 365
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1508,7 +1508,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1517,7 +1517,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1526,7 +1526,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1535,7 +1535,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1544,7 +1544,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_hp",
+          "ammo": "minedelta_ammo:md_545x39_hp",
           "name": "5.45x39毫米 HP",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1553,7 +1553,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1562,7 +1562,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1571,7 +1571,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1580,7 +1580,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1589,7 +1589,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1598,7 +1598,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1614,7 +1614,7 @@
       "name_zh": "AK-74N 5.45x39 突击步枪",
       "name_en": "AK-74N 5.45x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_hp",
+      "ammo": "minedelta_ammo:md_545x39_hp",
       "base_ammo_name": "5.45x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -1625,7 +1625,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1634,7 +1634,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1643,7 +1643,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1652,7 +1652,7 @@
           "speed": 189
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1661,7 +1661,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1670,7 +1670,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1679,7 +1679,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1688,7 +1688,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1697,7 +1697,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1706,7 +1706,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1715,7 +1715,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1724,7 +1724,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1740,7 +1740,7 @@
       "name_zh": "AKMN 7.62X39 突击步枪",
       "name_en": "AKMN 7.62x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_hp",
+      "ammo": "minedelta_ammo:md_762x39_hp",
       "base_ammo_name": "7.62x39毫米 HP",
       "damage": 7.31,
       "armor_ignore": 0.27,
@@ -1751,7 +1751,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -1760,7 +1760,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -1769,7 +1769,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -1778,7 +1778,7 @@
           "speed": 188
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -1787,7 +1787,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -1796,7 +1796,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -1805,7 +1805,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -1814,7 +1814,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -1830,7 +1830,7 @@
       "name_zh": "AKS-74U [现代化套件]",
       "name_en": "AKS-74U Modern 5.45x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_hp",
+      "ammo": "minedelta_ammo:md_545x39_hp",
       "base_ammo_name": "5.45x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -1841,7 +1841,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1850,7 +1850,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1859,7 +1859,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1868,7 +1868,7 @@
           "speed": 189
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1877,7 +1877,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1886,7 +1886,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -1895,7 +1895,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1904,7 +1904,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -1913,7 +1913,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1922,7 +1922,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -1931,7 +1931,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1940,7 +1940,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -1956,7 +1956,7 @@
       "name_zh": "AKS-74UN 5.45x39 短突击步枪",
       "name_en": "AKS-74UN 5.45x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_hp",
+      "ammo": "minedelta_ammo:md_545x39_hp",
       "base_ammo_name": "5.45x39毫米 HP",
       "damage": 7.22,
       "armor_ignore": 0.25,
@@ -1967,7 +1967,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1976,7 +1976,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -1985,7 +1985,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -1994,7 +1994,7 @@
           "speed": 189
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2003,7 +2003,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2012,7 +2012,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2021,7 +2021,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -2030,7 +2030,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -2039,7 +2039,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -2048,7 +2048,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -2057,7 +2057,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -2066,7 +2066,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -2082,7 +2082,7 @@
       "name_zh": "AN94 突击步枪",
       "name_en": "",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_ps",
+      "ammo": "minedelta_ammo:md_545x39_ps",
       "base_ammo_name": "5.45x39毫米 PS",
       "damage": 7.28,
       "armor_ignore": 0.28,
@@ -2093,7 +2093,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -2102,7 +2102,7 @@
           "speed": 365
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -2111,7 +2111,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -2120,7 +2120,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -2129,7 +2129,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -2138,7 +2138,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2147,7 +2147,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_hp",
+          "ammo": "minedelta_ammo:md_545x39_hp",
           "name": "5.45x39毫米 HP",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -2156,7 +2156,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -2165,7 +2165,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -2174,7 +2174,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2183,7 +2183,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -2192,7 +2192,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -2201,7 +2201,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -2217,7 +2217,7 @@
       "name_zh": "ASh-12 12.7x55 突击步枪",
       "name_en": "ASh-12 12.7x55 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_127x55_ps12a",
+      "ammo": "minedelta_ammo:md_127x55_ps12a",
       "base_ammo_name": "12.7x55毫米 PS12A",
       "damage": 8.11,
       "armor_ignore": 0.27,
@@ -2228,7 +2228,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_127x55_ps12",
+          "ammo": "minedelta_ammo:md_127x55_ps12",
           "name": "12.7x55毫米 PS12",
           "damage": 8.0,
           "armor_ignore": 0.33,
@@ -2237,7 +2237,7 @@
           "speed": 188
         },
         {
-          "ammo": "minedelta_ammo:eft_127x55_ps12b",
+          "ammo": "minedelta_ammo:md_127x55_ps12b",
           "name": "12.7x55毫米 PS12B",
           "damage": 8.0,
           "armor_ignore": 0.45,
@@ -2325,7 +2325,7 @@
       "name_zh": "AS “巨浪” MOD.4 9x39 特种突击步枪",
       "name_en": "AS VAL MOD.4 9x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_9x39_fmj",
+      "ammo": "minedelta_ammo:md_9x39_fmj",
       "base_ammo_name": "9x39毫米 FMJ",
       "damage": 7.0,
       "armor_ignore": 0.27,
@@ -2336,7 +2336,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp5",
+          "ammo": "minedelta_ammo:md_9x39_sp5",
           "name": "9x39毫米 SP-5",
           "damage": 7.68,
           "armor_ignore": 0.25,
@@ -2345,7 +2345,7 @@
           "speed": 140
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_pab9",
+          "ammo": "minedelta_ammo:md_9x39_pab9",
           "name": "9x39毫米 PAB-9",
           "damage": 9.0,
           "armor_ignore": 0.33,
@@ -2354,7 +2354,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp6",
+          "ammo": "minedelta_ammo:md_9x39_sp6",
           "name": "9x39毫米 SP-6",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -2363,7 +2363,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_bp",
+          "ammo": "minedelta_ammo:md_9x39_bp",
           "name": "9x39毫米 7N12 BP",
           "damage": 9.0,
           "armor_ignore": 0.45,
@@ -2372,7 +2372,7 @@
           "speed": 155
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_spp",
+          "ammo": "minedelta_ammo:md_9x39_spp",
           "name": "9x39毫米 7N9 SPP",
           "damage": 7.0,
           "armor_ignore": 0.29,
@@ -2791,7 +2791,7 @@
       "name_zh": "DB-4 乌萨斯",
       "name_en": "DB-4 Ursus",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.0,
       "armor_ignore": 0.06,
@@ -2802,7 +2802,7 @@
       "ammo_amount": 2,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -2811,7 +2811,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2820,7 +2820,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2829,7 +2829,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -2838,7 +2838,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -2847,7 +2847,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -2856,7 +2856,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -2865,7 +2865,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2881,7 +2881,7 @@
       "name_zh": "DB-2 杜林人",
       "name_en": "DB-2 Durin",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.2,
       "armor_ignore": 0.06,
@@ -2892,7 +2892,7 @@
       "ammo_amount": 2,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -2901,7 +2901,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2910,7 +2910,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2919,7 +2919,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -2928,7 +2928,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -2937,7 +2937,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -2946,7 +2946,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -2955,7 +2955,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -2971,7 +2971,7 @@
       "name_zh": ".50 沙漠之鹰",
       "name_en": "Deagle 50",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_50ae_fmj",
+      "ammo": "minedelta_ammo:md_50ae_fmj",
       "base_ammo_name": ".50 AE FMJ",
       "damage": 7.6,
       "armor_ignore": 0.26,
@@ -2982,7 +2982,7 @@
       "ammo_amount": 7,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_50ae_cs",
+          "ammo": "minedelta_ammo:md_50ae_cs",
           "name": ".50 AE实心铜弹",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -2991,7 +2991,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_50ae_fmj",
+          "ammo": "minedelta_ammo:md_50ae_fmj",
           "name": ".50 AE FMJ",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -3000,7 +3000,7 @@
           "speed": 129
         },
         {
-          "ammo": "minedelta_ammo:eft_50ae_jhp",
+          "ammo": "minedelta_ammo:md_50ae_jhp",
           "name": ".50 AE JHP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -3033,7 +3033,7 @@
       "name_zh": "Magnum Research “沙漠之鹰”L6 .50 AE 手枪",
       "name_en": "Magnum Research “Desert Eagle”L6 .50 AE pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_50ae_jhp",
+      "ammo": "minedelta_ammo:md_50ae_jhp",
       "base_ammo_name": ".50 AE JHP",
       "damage": 8.3,
       "armor_ignore": 0.2,
@@ -3044,7 +3044,7 @@
       "ammo_amount": 7,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_50ae_cs",
+          "ammo": "minedelta_ammo:md_50ae_cs",
           "name": ".50 AE实心铜弹",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -3053,7 +3053,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_50ae_fmj",
+          "ammo": "minedelta_ammo:md_50ae_fmj",
           "name": ".50 AE FMJ",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -3267,7 +3267,7 @@
       "name_zh": "FN Five-seveN MK1 5.7x28 手枪",
       "name_en": "FN Five-seveN MK1 5.7x28 pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_57x28_r37f",
+      "ammo": "minedelta_ammo:md_57x28_r37f",
       "base_ammo_name": "5.7x28毫米 R37.F",
       "damage": 6.7,
       "armor_ignore": 0.2,
@@ -3278,7 +3278,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_57x28_ss190",
+          "ammo": "minedelta_ammo:md_57x28_ss190",
           "name": "5.7x28毫米 SS190",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -3294,7 +3294,7 @@
       "name_zh": "FN EVOLYS 机枪",
       "name_en": "FN EVOLYS Machine Gun",
       "type": "mg",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 16.0,
       "armor_ignore": 0.33,
@@ -3305,7 +3305,7 @@
       "ammo_amount": 75,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -3314,7 +3314,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -3323,7 +3323,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -3332,7 +3332,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 14.4,
           "armor_ignore": 0.37,
@@ -3341,7 +3341,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -3350,7 +3350,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 12.0,
           "armor_ignore": 0.45,
@@ -3359,7 +3359,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -3368,7 +3368,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 18.0,
           "armor_ignore": 0.25,
@@ -3384,7 +3384,7 @@
       "name_zh": "FN FAL 战斗步枪",
       "name_en": "FN FAL Battle Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 7.55,
       "armor_ignore": 0.34,
@@ -3395,7 +3395,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -3404,7 +3404,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -3413,7 +3413,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -3422,7 +3422,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -3431,7 +3431,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -3440,7 +3440,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -3449,7 +3449,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -3458,7 +3458,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 7.57,
           "armor_ignore": 0.25,
@@ -3474,7 +3474,7 @@
       "name_zh": "FN P90 5.7x28 微型冲锋枪",
       "name_en": "FN P90 5.7x28 PDW",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_57x28_r37f",
+      "ammo": "minedelta_ammo:md_57x28_r37f",
       "base_ammo_name": "5.7x28毫米 R37.F",
       "damage": 5.6,
       "armor_ignore": 0.05,
@@ -3485,7 +3485,7 @@
       "ammo_amount": 50,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_57x28_ss190",
+          "ammo": "minedelta_ammo:md_57x28_ss190",
           "name": "5.7x28毫米 SS190",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -3501,7 +3501,7 @@
       "name_zh": "HK G36 5.56x45 突击步枪 C",
       "name_en": "HK G36 5.56x45 assault rifle C",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.3,
       "armor_ignore": 0.25,
@@ -3512,7 +3512,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -3521,7 +3521,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -3530,7 +3530,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -3539,7 +3539,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -3548,7 +3548,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -3557,7 +3557,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -3566,7 +3566,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -3575,7 +3575,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -3584,7 +3584,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -3593,7 +3593,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -3681,7 +3681,7 @@
       "name_zh": "加利尔 ACE-32 突击步枪",
       "name_en": "",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 7.31,
       "armor_ignore": 0.31,
@@ -3692,7 +3692,7 @@
       "ammo_amount": 35,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -3701,7 +3701,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -3710,7 +3710,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -3719,7 +3719,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -3728,7 +3728,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -3737,7 +3737,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -3746,7 +3746,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -3755,7 +3755,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -3764,7 +3764,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -3780,7 +3780,7 @@
       "name_zh": "FN GL-40 Mk.2 榴弹发射器",
       "name_en": "",
       "type": "rpg",
-      "ammo": "minedelta_ammo:eft_m382",
+      "ammo": "minedelta_ammo:md_m382",
       "base_ammo_name": "40x46毫米 M381(HE)",
       "damage": 25,
       "armor_ignore": 0.1,
@@ -3791,7 +3791,7 @@
       "ammo_amount": 1,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_m406",
+          "ammo": "minedelta_ammo:md_m406",
           "name": "40x46毫米 M386(HE)",
           "damage": 25,
           "armor_ignore": 1.0,
@@ -3800,7 +3800,7 @@
           "speed": 76
         },
         {
-          "ammo": "minedelta_ammo:eft_m433",
+          "ammo": "minedelta_ammo:md_m433",
           "name": "40x46毫米 M433 (HEDP)",
           "damage": 25,
           "armor_ignore": 1.0,
@@ -3809,7 +3809,7 @@
           "speed": 76
         },
         {
-          "ammo": "minedelta_ammo:eft_m576",
+          "ammo": "minedelta_ammo:md_m576",
           "name": "40x46毫米 M576(MP-APERS)",
           "damage": 32,
           "armor_ignore": 0.2,
@@ -4013,7 +4013,7 @@
       "name_zh": "G3 战斗步枪",
       "name_en": "HK G3 Battle rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 7.49,
       "armor_ignore": 0.36,
@@ -4024,7 +4024,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -4033,7 +4033,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -4042,7 +4042,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -4051,7 +4051,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -4060,7 +4060,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -4069,7 +4069,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -4078,7 +4078,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -4087,7 +4087,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 7.57,
           "armor_ignore": 0.25,
@@ -4103,7 +4103,7 @@
       "name_zh": "MK23 进攻手枪",
       "name_en": "MK23 Offensive Pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 7.8,
       "armor_ignore": 0.26,
@@ -4114,7 +4114,7 @@
       "ammo_amount": 12,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -4123,7 +4123,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -4132,7 +4132,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -4247,7 +4247,7 @@
       "name_zh": "MP7A1 冲锋枪",
       "name_en": "MP7A1 PDW",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+      "ammo": "minedelta_ammo:md_46x30_fmjsx",
       "base_ammo_name": "4.6x30毫米 FMJ SX",
       "damage": 5.8,
       "armor_ignore": 0.15,
@@ -4258,7 +4258,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_46x30_apsx",
+          "ammo": "minedelta_ammo:md_46x30_apsx",
           "name": "4.6x30毫米 AP SX",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -4267,7 +4267,7 @@
           "speed": 199
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_asx",
+          "ammo": "minedelta_ammo:md_46x30_asx",
           "name": "4.6x30毫米 Action SX",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -4276,7 +4276,7 @@
           "speed": 202
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+          "ammo": "minedelta_ammo:md_46x30_fmjsx",
           "name": "4.6x30毫米 FMJ SX",
           "damage": 6.8,
           "armor_ignore": 0.122,
@@ -4285,7 +4285,7 @@
           "speed": 182
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_jspsx",
+          "ammo": "minedelta_ammo:md_46x30_jspsx",
           "name": "4.6x30毫米 JSP SX",
           "damage": 6.8,
           "armor_ignore": 0.098,
@@ -4352,7 +4352,7 @@
       "name_zh": "M1014 战斗霰弹枪",
       "name_en": "M1014 Battle Shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 2.87,
       "armor_ignore": 0.04,
@@ -4363,7 +4363,7 @@
       "ammo_amount": 6,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -4372,7 +4372,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4381,7 +4381,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4390,7 +4390,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -4399,7 +4399,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -4408,7 +4408,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -4417,7 +4417,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -4426,7 +4426,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4603,7 +4603,7 @@
       "name_zh": "温彻斯特 1866 杠杆步枪",
       "name_en": "Winchester 1866 Rifle",
       "type": "dmr",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 12,
       "armor_ignore": 0.0,
@@ -4614,7 +4614,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -4623,7 +4623,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -4632,7 +4632,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 5.4,
           "armor_ignore": 0.05,
@@ -4648,7 +4648,7 @@
       "name_zh": "M1897 “堑壕清扫者”",
       "name_en": "M1897 “Trench Gun”",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.46,
       "armor_ignore": 0.04,
@@ -4659,7 +4659,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -4668,7 +4668,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4677,7 +4677,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4686,7 +4686,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -4695,7 +4695,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -4704,7 +4704,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -4713,7 +4713,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -4722,7 +4722,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -4738,7 +4738,7 @@
       "name_zh": "M1911 手枪",
       "name_en": "M1911",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 7.4,
       "armor_ignore": 0.26,
@@ -4749,7 +4749,7 @@
       "ammo_amount": 7,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -4758,7 +4758,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -4767,7 +4767,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -4855,7 +4855,7 @@
       "name_zh": "M320 榴弹发射器",
       "name_en": "M320 Grenade Launcher",
       "type": "rpg",
-      "ammo": "minedelta_ammo:eft_m406",
+      "ammo": "minedelta_ammo:md_m406",
       "base_ammo_name": "40x46毫米 M386(HE)",
       "damage": 10,
       "armor_ignore": 0.0,
@@ -4872,7 +4872,7 @@
       "name_zh": "柯尔特 M4A1 5.56x45 卡宾枪",
       "name_en": "Colt M4A1 5.56x45 Carbine",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.3,
       "armor_ignore": 0.25,
@@ -4883,7 +4883,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -4892,7 +4892,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -4901,7 +4901,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -4910,7 +4910,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -4919,7 +4919,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -4928,7 +4928,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -4937,7 +4937,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -4946,7 +4946,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -4955,7 +4955,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -4964,7 +4964,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -5052,7 +5052,7 @@
       "name_zh": "柯尔特 M4A1 5.56x45 卡宾枪 SOPMOD II",
       "name_en": "Colt M4A1 5.56x45 Carbine SOPMOD II",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.3,
       "armor_ignore": 0.25,
@@ -5063,7 +5063,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -5072,7 +5072,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -5081,7 +5081,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -5090,7 +5090,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -5099,7 +5099,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -5108,7 +5108,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -5117,7 +5117,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -5126,7 +5126,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -5135,7 +5135,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -5144,7 +5144,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -5194,7 +5194,7 @@
       "name_zh": "M870 霰弹枪",
       "name_en": "M870",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 2.87,
       "armor_ignore": 0.04,
@@ -5205,7 +5205,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -5214,7 +5214,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5223,7 +5223,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5232,7 +5232,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -5241,7 +5241,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -5250,7 +5250,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -5259,7 +5259,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -5268,7 +5268,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5284,7 +5284,7 @@
       "name_zh": "莫辛-纳甘 7.62x54R 栓动式步枪（步兵型）",
       "name_en": "Mosin 7.62x54R bolt-action rifle (Infantry)",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+      "ammo": "minedelta_ammo:md_762x54r_hpbt",
       "base_ammo_name": "7.62x54毫米 R HP BT",
       "damage": 7.49,
       "armor_ignore": 0.31,
@@ -5295,7 +5295,7 @@
       "ammo_amount": 4,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 8.0,
           "armor_ignore": 0.29,
@@ -5304,7 +5304,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 8.0,
           "armor_ignore": 0.29,
@@ -5313,7 +5313,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 8.0,
           "armor_ignore": 0.33,
@@ -5322,7 +5322,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 8.0,
           "armor_ignore": 0.33,
@@ -5331,7 +5331,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 8.0,
           "armor_ignore": 0.37,
@@ -5340,7 +5340,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 8.0,
           "armor_ignore": 0.41,
@@ -5349,7 +5349,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 8.0,
           "armor_ignore": 0.41,
@@ -5358,7 +5358,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 8.0,
           "armor_ignore": 0.45,
@@ -5374,7 +5374,7 @@
       "name_zh": "莫辛-纳甘 7.62x54R 栓动式步枪（狙击型）",
       "name_en": "Mosin 7.62x54R bolt-action rifle (Sniper)",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+      "ammo": "minedelta_ammo:md_762x54r_hpbt",
       "base_ammo_name": "7.62x54毫米 R HP BT",
       "damage": 12.6,
       "armor_ignore": 0.57,
@@ -5385,7 +5385,7 @@
       "ammo_amount": 4,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -5394,7 +5394,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -5403,7 +5403,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -5412,7 +5412,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -5421,7 +5421,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 18.0,
           "armor_ignore": 0.73,
@@ -5430,7 +5430,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -5439,7 +5439,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -5448,7 +5448,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 18.0,
           "armor_ignore": 0.85,
@@ -5597,7 +5597,7 @@
       "name_zh": "M134 转管机枪",
       "name_en": "M134 Minigun",
       "type": "mg",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 14.0,
       "armor_ignore": 0.33,
@@ -5608,7 +5608,7 @@
       "ammo_amount": null,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -5617,7 +5617,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -5626,7 +5626,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -5635,7 +5635,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 14.4,
           "armor_ignore": 0.37,
@@ -5644,7 +5644,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -5653,7 +5653,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 12.0,
           "armor_ignore": 0.45,
@@ -5662,7 +5662,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -5671,7 +5671,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 18.0,
           "armor_ignore": 0.25,
@@ -5687,7 +5687,7 @@
       "name_zh": "MK14 EBR 精确射手步枪",
       "name_en": "MK14 EBR",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 7.74,
       "armor_ignore": 0.36,
@@ -5698,7 +5698,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -5707,7 +5707,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -5716,7 +5716,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -5725,7 +5725,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -5734,7 +5734,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -5743,7 +5743,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -5752,7 +5752,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -5761,7 +5761,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 7.57,
           "armor_ignore": 0.25,
@@ -5849,7 +5849,7 @@
       "name_zh": "MP-133 12铅径 泵动式霰弹枪",
       "name_en": "MP-133 12ga shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.07,
       "armor_ignore": 0.0,
@@ -5860,7 +5860,7 @@
       "ammo_amount": 4,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5869,7 +5869,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -5878,7 +5878,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -5887,7 +5887,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5896,7 +5896,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -5905,7 +5905,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -5914,7 +5914,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -5930,7 +5930,7 @@
       "name_zh": "MP-153 12铅径 半自动霰弹枪",
       "name_en": "MP-153 12ga shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.07,
       "armor_ignore": 0.0,
@@ -5941,7 +5941,7 @@
       "ammo_amount": 4,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5950,7 +5950,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -5959,7 +5959,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -5968,7 +5968,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -5977,7 +5977,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -5986,7 +5986,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -5995,7 +5995,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -6011,7 +6011,7 @@
       "name_zh": "雅利金 MP-443 “乌鸦” 9x19 手枪",
       "name_en": "Yarygin MP-443 “Grach” 9x19 pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_9x19_pso",
+      "ammo": "minedelta_ammo:md_9x19_pso",
       "base_ammo_name": "9x19毫米 PSO gzh",
       "damage": 6.7,
       "armor_ignore": 0.23,
@@ -6022,7 +6022,7 @@
       "ammo_amount": 17,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x19_rip",
+          "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -6031,7 +6031,7 @@
           "speed": 112
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_qm",
+          "ammo": "minedelta_ammo:md_9x19_qm",
           "name": "9x19毫米 QuakeMaker",
           "damage": 8.4,
           "armor_ignore": 0.23,
@@ -6040,7 +6040,7 @@
           "speed": 85
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_cci",
+          "ammo": "minedelta_ammo:md_9x19_cci",
           "name": "9x19毫米 Luger CCI",
           "damage": 8.4,
           "armor_ignore": 0.23,
@@ -6049,7 +6049,7 @@
           "speed": 123
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_gt",
+          "ammo": "minedelta_ammo:md_9x19_gt",
           "name": "9x19毫米 绿色曳光弹",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -6058,7 +6058,7 @@
           "speed": 107
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_m882",
+          "ammo": "minedelta_ammo:md_9x19_m882",
           "name": "9x19毫米 FMJ M882",
           "damage": 7.2,
           "armor_ignore": 0.29,
@@ -6067,7 +6067,7 @@
           "speed": 113
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_pst",
+          "ammo": "minedelta_ammo:md_9x19_pst",
           "name": "9x19毫米 Pst gzh",
           "damage": 6.6,
           "armor_ignore": 0.32,
@@ -6076,7 +6076,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_ap63",
+          "ammo": "minedelta_ammo:md_9x19_ap63",
           "name": "9x19毫米 AP 6.3",
           "damage": 6.6,
           "armor_ignore": 0.32,
@@ -6085,7 +6085,7 @@
           "speed": 115
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_7n31",
+          "ammo": "minedelta_ammo:md_9x19_7n31",
           "name": "9x19毫米 7N31",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -6101,7 +6101,7 @@
       "name_zh": "HK MP5N 9x19 冲锋枪",
       "name_en": "HK MP5N 9x19 SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_9x19_pso",
+      "ammo": "minedelta_ammo:md_9x19_pso",
       "base_ammo_name": "9x19毫米 PSO gzh",
       "damage": 5.8,
       "armor_ignore": 0.07,
@@ -6112,7 +6112,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x19_rip",
+          "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -6121,7 +6121,7 @@
           "speed": 112
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_qm",
+          "ammo": "minedelta_ammo:md_9x19_qm",
           "name": "9x19毫米 QuakeMaker",
           "damage": 6.8,
           "armor_ignore": 0.074,
@@ -6130,7 +6130,7 @@
           "speed": 85
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_cci",
+          "ammo": "minedelta_ammo:md_9x19_cci",
           "name": "9x19毫米 Luger CCI",
           "damage": 5.4,
           "armor_ignore": 0.074,
@@ -6139,7 +6139,7 @@
           "speed": 123
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_gt",
+          "ammo": "minedelta_ammo:md_9x19_gt",
           "name": "9x19毫米 绿色曳光弹",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -6148,7 +6148,7 @@
           "speed": 107
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_m882",
+          "ammo": "minedelta_ammo:md_9x19_m882",
           "name": "9x19毫米 FMJ M882",
           "damage": 5.4,
           "armor_ignore": 0.122,
@@ -6157,7 +6157,7 @@
           "speed": 113
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_pst",
+          "ammo": "minedelta_ammo:md_9x19_pst",
           "name": "9x19毫米 Pst gzh",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -6166,7 +6166,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_ap63",
+          "ammo": "minedelta_ammo:md_9x19_ap63",
           "name": "9x19毫米 AP 6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -6175,7 +6175,7 @@
           "speed": 115
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_7n31",
+          "ammo": "minedelta_ammo:md_9x19_7n31",
           "name": "9x19毫米 7N31",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -6191,7 +6191,7 @@
       "name_zh": "HK MP7冲锋枪",
       "name_en": "",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+      "ammo": "minedelta_ammo:md_46x30_fmjsx",
       "base_ammo_name": "4.6x30毫米 FMJ SX",
       "damage": 5.72,
       "armor_ignore": 0.05,
@@ -6202,7 +6202,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_46x30_apsx",
+          "ammo": "minedelta_ammo:md_46x30_apsx",
           "name": "4.6x30毫米 AP SX",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -6211,7 +6211,7 @@
           "speed": 199
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_asx",
+          "ammo": "minedelta_ammo:md_46x30_asx",
           "name": "4.6x30毫米 Action SX",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -6220,7 +6220,7 @@
           "speed": 202
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+          "ammo": "minedelta_ammo:md_46x30_fmjsx",
           "name": "4.6x30毫米 FMJ SX",
           "damage": 6.8,
           "armor_ignore": 0.122,
@@ -6229,7 +6229,7 @@
           "speed": 182
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_jspsx",
+          "ammo": "minedelta_ammo:md_46x30_jspsx",
           "name": "4.6x30毫米 JSP SX",
           "damage": 6.8,
           "armor_ignore": 0.098,
@@ -6245,7 +6245,7 @@
       "name_zh": "HK MP7A1 4.6x30 微型冲锋枪",
       "name_en": "HK MP7A1 4.6x30 PDW",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_46x30_asx",
+      "ammo": "minedelta_ammo:md_46x30_asx",
       "base_ammo_name": "4.6x30毫米 Action SX",
       "damage": 5.0,
       "armor_ignore": 0.14,
@@ -6256,7 +6256,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+          "ammo": "minedelta_ammo:md_46x30_fmjsx",
           "name": "4.6x30毫米 FMJ SX",
           "damage": 6.8,
           "armor_ignore": 0.122,
@@ -6265,7 +6265,7 @@
           "speed": 182
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_jspsx",
+          "ammo": "minedelta_ammo:md_46x30_jspsx",
           "name": "4.6x30毫米 JSP SX",
           "damage": 6.8,
           "armor_ignore": 0.098,
@@ -6274,7 +6274,7 @@
           "speed": 170
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_apsx",
+          "ammo": "minedelta_ammo:md_46x30_apsx",
           "name": "4.6x30毫米 AP SX",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -6290,7 +6290,7 @@
       "name_zh": "HK MP7A2 4.6x30 微型冲锋枪",
       "name_en": "HK MP7A2 4.6x30 PDW",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_46x30_asx",
+      "ammo": "minedelta_ammo:md_46x30_asx",
       "base_ammo_name": "4.6x30毫米 Action SX",
       "damage": 5.4,
       "armor_ignore": 0.11,
@@ -6301,7 +6301,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+          "ammo": "minedelta_ammo:md_46x30_fmjsx",
           "name": "4.6x30毫米 FMJ SX",
           "damage": 6.8,
           "armor_ignore": 0.122,
@@ -6310,7 +6310,7 @@
           "speed": 182
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_jspsx",
+          "ammo": "minedelta_ammo:md_46x30_jspsx",
           "name": "4.6x30毫米 JSP SX",
           "damage": 6.8,
           "armor_ignore": 0.098,
@@ -6319,7 +6319,7 @@
           "speed": 170
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_apsx",
+          "ammo": "minedelta_ammo:md_46x30_apsx",
           "name": "4.6x30毫米 AP SX",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -6335,7 +6335,7 @@
       "name_zh": "B&T MP9-N 9x19 微型冲锋枪",
       "name_en": "B&T MP9-N 9x19 SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_9x19_pso",
+      "ammo": "minedelta_ammo:md_9x19_pso",
       "base_ammo_name": "9x19毫米 PSO gzh",
       "damage": 5.8,
       "armor_ignore": 0.07,
@@ -6346,7 +6346,7 @@
       "ammo_amount": 15,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x19_rip",
+          "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -6355,7 +6355,7 @@
           "speed": 112
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_qm",
+          "ammo": "minedelta_ammo:md_9x19_qm",
           "name": "9x19毫米 QuakeMaker",
           "damage": 6.8,
           "armor_ignore": 0.074,
@@ -6364,7 +6364,7 @@
           "speed": 85
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_cci",
+          "ammo": "minedelta_ammo:md_9x19_cci",
           "name": "9x19毫米 Luger CCI",
           "damage": 5.4,
           "armor_ignore": 0.074,
@@ -6373,7 +6373,7 @@
           "speed": 123
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_gt",
+          "ammo": "minedelta_ammo:md_9x19_gt",
           "name": "9x19毫米 绿色曳光弹",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -6382,7 +6382,7 @@
           "speed": 107
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_m882",
+          "ammo": "minedelta_ammo:md_9x19_m882",
           "name": "9x19毫米 FMJ M882",
           "damage": 5.4,
           "armor_ignore": 0.122,
@@ -6391,7 +6391,7 @@
           "speed": 113
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_pst",
+          "ammo": "minedelta_ammo:md_9x19_pst",
           "name": "9x19毫米 Pst gzh",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -6400,7 +6400,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_ap63",
+          "ammo": "minedelta_ammo:md_9x19_ap63",
           "name": "9x19毫米 AP 6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -6409,7 +6409,7 @@
           "speed": 115
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_7n31",
+          "ammo": "minedelta_ammo:md_9x19_7n31",
           "name": "9x19毫米 7N31",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -6514,7 +6514,7 @@
       "name_zh": "伯莱塔 “新星” 霰弹枪",
       "name_en": "",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 3.62,
       "armor_ignore": 0.05,
@@ -6525,7 +6525,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -6534,7 +6534,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -6543,7 +6543,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -6552,7 +6552,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -6561,7 +6561,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -6570,7 +6570,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -6579,7 +6579,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -6588,7 +6588,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -6703,7 +6703,7 @@
       "name_zh": "P320 手枪",
       "name_en": "P320",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 7.4,
       "armor_ignore": 0.26,
@@ -6714,7 +6714,7 @@
       "ammo_amount": 12,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -6723,7 +6723,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -6732,7 +6732,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -6748,7 +6748,7 @@
       "name_zh": "P90 冲锋枪",
       "name_en": "P90 PDW",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_57x28_ss190",
+      "ammo": "minedelta_ammo:md_57x28_ss190",
       "base_ammo_name": "5.7x28毫米 SS190",
       "damage": 5.4,
       "armor_ignore": 0.1,
@@ -6759,7 +6759,7 @@
       "ammo_amount": 50,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_57x28_r37f",
+          "ammo": "minedelta_ammo:md_57x28_r37f",
           "name": "5.7x28毫米 R37.F",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -6768,7 +6768,7 @@
           "speed": 213
         },
         {
-          "ammo": "minedelta_ammo:eft_57x28_ss190",
+          "ammo": "minedelta_ammo:md_57x28_ss190",
           "name": "5.7x28毫米 SS190",
           "damage": 6.8,
           "armor_ignore": 0.17,
@@ -6784,7 +6784,7 @@
       "name_zh": "PKM 通用机枪",
       "name_en": "PKM GPMG",
       "type": "mg",
-      "ammo": "minedelta_ammo:eft_762x54r_lps",
+      "ammo": "minedelta_ammo:md_762x54r_lps",
       "base_ammo_name": "7.62x54R LPS Gzh",
       "damage": 18.0,
       "armor_ignore": 0.33,
@@ -6795,7 +6795,7 @@
       "ammo_amount": 75,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -6804,7 +6804,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 14.4,
           "armor_ignore": 0.37,
@@ -6813,7 +6813,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 12.0,
           "armor_ignore": 0.45,
@@ -6822,7 +6822,7 @@
           "speed": 330
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -6831,7 +6831,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+          "ammo": "minedelta_ammo:md_762x54r_hpbt",
           "name": "7.62x54毫米 R HP BT",
           "damage": 18.0,
           "armor_ignore": 0.25,
@@ -6840,7 +6840,7 @@
           "speed": 336
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -6849,7 +6849,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -6858,7 +6858,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -6867,7 +6867,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -6982,7 +6982,7 @@
       "name_zh": "QBZ95 5.8x42 突击步枪",
       "name_en": "QBZ95 5.8x42 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_58x42_dbp87",
+      "ammo": "minedelta_ammo:md_58x42_dbp87",
       "base_ammo_name": "5.8x42毫米 DBP87",
       "damage": 7.18,
       "armor_ignore": 0.33,
@@ -6993,7 +6993,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_58x42_rrlp",
+          "ammo": "minedelta_ammo:md_58x42_rrlp",
           "name": "5.8x42毫米 低侵彻力弹",
           "damage": 7.14,
           "armor_ignore": 0.25,
@@ -7002,7 +7002,7 @@
           "speed": 265
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp191",
+          "ammo": "minedelta_ammo:md_58x42_dbp191",
           "name": "5.8x42毫米 DBP191",
           "damage": 7.14,
           "armor_ignore": 0.33,
@@ -7011,7 +7011,7 @@
           "speed": 285
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp10",
+          "ammo": "minedelta_ammo:md_58x42_dbp10",
           "name": "5.8x42毫米 DBP10",
           "damage": 7.14,
           "armor_ignore": 0.41,
@@ -7020,7 +7020,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dvc12",
+          "ammo": "minedelta_ammo:md_58x42_dvc12",
           "name": "5.8x42毫米 DVC-12",
           "damage": 7.14,
           "armor_ignore": 0.45,
@@ -7036,7 +7036,7 @@
       "name_zh": "191式 突击步枪",
       "name_en": "QBZ-191 Assault Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_58x42_dbp87",
+      "ammo": "minedelta_ammo:md_58x42_dbp87",
       "base_ammo_name": "5.8x42毫米 DBP87",
       "damage": 7.12,
       "armor_ignore": 0.34,
@@ -7047,7 +7047,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp10",
+          "ammo": "minedelta_ammo:md_58x42_dbp10",
           "name": "5.8x42毫米 DBP10",
           "damage": 7.14,
           "armor_ignore": 0.41,
@@ -7056,7 +7056,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp191",
+          "ammo": "minedelta_ammo:md_58x42_dbp191",
           "name": "5.8x42毫米 DBP191",
           "damage": 7.14,
           "armor_ignore": 0.33,
@@ -7065,7 +7065,7 @@
           "speed": 285
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp87",
+          "ammo": "minedelta_ammo:md_58x42_dbp87",
           "name": "5.8x42毫米 DBP87",
           "damage": 7.14,
           "armor_ignore": 0.29,
@@ -7074,7 +7074,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dvc12",
+          "ammo": "minedelta_ammo:md_58x42_dvc12",
           "name": "5.8x42毫米 DVC-12",
           "damage": 7.14,
           "armor_ignore": 0.45,
@@ -7083,7 +7083,7 @@
           "speed": 300
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_rrlp",
+          "ammo": "minedelta_ammo:md_58x42_rrlp",
           "name": "5.8x42毫米 低侵彻力弹",
           "damage": 7.14,
           "armor_ignore": 0.25,
@@ -7099,7 +7099,7 @@
       "name_zh": "95式 \"长弓\" 突击步枪",
       "name_en": "QBZ-95 \"Longbow\"",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_58x42_dbp87",
+      "ammo": "minedelta_ammo:md_58x42_dbp87",
       "base_ammo_name": "5.8x42毫米 DBP87",
       "damage": 7.09,
       "armor_ignore": 0.34,
@@ -7110,7 +7110,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp10",
+          "ammo": "minedelta_ammo:md_58x42_dbp10",
           "name": "5.8x42毫米 DBP10",
           "damage": 7.14,
           "armor_ignore": 0.41,
@@ -7119,7 +7119,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp191",
+          "ammo": "minedelta_ammo:md_58x42_dbp191",
           "name": "5.8x42毫米 DBP191",
           "damage": 7.14,
           "armor_ignore": 0.33,
@@ -7128,7 +7128,7 @@
           "speed": 285
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dbp87",
+          "ammo": "minedelta_ammo:md_58x42_dbp87",
           "name": "5.8x42毫米 DBP87",
           "damage": 7.14,
           "armor_ignore": 0.29,
@@ -7137,7 +7137,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_dvc12",
+          "ammo": "minedelta_ammo:md_58x42_dvc12",
           "name": "5.8x42毫米 DVC-12",
           "damage": 7.14,
           "armor_ignore": 0.45,
@@ -7146,7 +7146,7 @@
           "speed": 300
         },
         {
-          "ammo": "minedelta_ammo:eft_58x42_rrlp",
+          "ammo": "minedelta_ammo:md_58x42_rrlp",
           "name": "5.8x42毫米 低侵彻力弹",
           "damage": 7.14,
           "armor_ignore": 0.25,
@@ -7162,7 +7162,7 @@
       "name_zh": "QR-24 “原型” 突击步枪",
       "name_en": "QR-24 \"Prototype\" Assault Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_545x39_ps",
+      "ammo": "minedelta_ammo:md_545x39_ps",
       "base_ammo_name": "5.45x39毫米 PS",
       "damage": 7.18,
       "armor_ignore": 0.27,
@@ -7173,7 +7173,7 @@
       "ammo_amount": 32,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n39",
+          "ammo": "minedelta_ammo:md_545x39_7n39",
           "name": "5.45x39毫米 7N39",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -7182,7 +7182,7 @@
           "speed": 365
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_7n40",
+          "ammo": "minedelta_ammo:md_545x39_7n40",
           "name": "5.45x39毫米 7N40",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -7191,7 +7191,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bp",
+          "ammo": "minedelta_ammo:md_545x39_bp",
           "name": "5.45x39毫米 BP",
           "damage": 7.06,
           "armor_ignore": 0.41,
@@ -7200,7 +7200,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bs",
+          "ammo": "minedelta_ammo:md_545x39_bs",
           "name": "5.45x39毫米 BS",
           "damage": 7.06,
           "armor_ignore": 0.45,
@@ -7209,7 +7209,7 @@
           "speed": 367
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_bt",
+          "ammo": "minedelta_ammo:md_545x39_bt",
           "name": "5.45x39毫米 BT",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -7218,7 +7218,7 @@
           "speed": 358
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_fmj",
+          "ammo": "minedelta_ammo:md_545x39_fmj",
           "name": "5.45x39毫米 FMJ",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -7227,7 +7227,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_hp",
+          "ammo": "minedelta_ammo:md_545x39_hp",
           "name": "5.45x39毫米 HP",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -7236,7 +7236,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_pp",
+          "ammo": "minedelta_ammo:md_545x39_pp",
           "name": "5.45x39毫米 PP",
           "damage": 7.06,
           "armor_ignore": 0.37,
@@ -7245,7 +7245,7 @@
           "speed": 360
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_prs",
+          "ammo": "minedelta_ammo:md_545x39_prs",
           "name": "5.45x39毫米 PRS",
           "damage": 7.06,
           "armor_ignore": 0.25,
@@ -7254,7 +7254,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_ps",
+          "ammo": "minedelta_ammo:md_545x39_ps",
           "name": "5.45x39毫米 PS",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -7263,7 +7263,7 @@
           "speed": 361
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_sp",
+          "ammo": "minedelta_ammo:md_545x39_sp",
           "name": "5.45x39毫米 SP",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -7272,7 +7272,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_t",
+          "ammo": "minedelta_ammo:md_545x39_t",
           "name": "5.45x39毫米 T",
           "damage": 7.06,
           "armor_ignore": 0.33,
@@ -7281,7 +7281,7 @@
           "speed": 359
         },
         {
-          "ammo": "minedelta_ammo:eft_545x39_us",
+          "ammo": "minedelta_ammo:md_545x39_us",
           "name": "5.45x39毫米 US",
           "damage": 7.06,
           "armor_ignore": 0.29,
@@ -7331,7 +7331,7 @@
       "name_zh": "RPK 轻机枪",
       "name_en": "RPK",
       "type": "mg",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 12.0,
       "armor_ignore": 0.33,
@@ -7342,7 +7342,7 @@
       "ammo_amount": 40,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -7351,7 +7351,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -7360,7 +7360,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 18.0,
           "armor_ignore": 0.25,
@@ -7369,7 +7369,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 12.0,
           "armor_ignore": 0.45,
@@ -7378,7 +7378,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 13.2,
           "armor_ignore": 0.41,
@@ -7387,7 +7387,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 14.4,
           "armor_ignore": 0.37,
@@ -7396,7 +7396,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 16.8,
           "armor_ignore": 0.29,
@@ -7405,7 +7405,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -7414,7 +7414,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 15.6,
           "armor_ignore": 0.33,
@@ -7430,7 +7430,7 @@
       "name_zh": "RSh-12 12.7x55转轮手枪",
       "name_en": "",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_127x55_ps12a",
+      "ammo": "minedelta_ammo:md_127x55_ps12a",
       "base_ammo_name": "12.7x55毫米 PS12A",
       "damage": 8.8,
       "armor_ignore": 0.2,
@@ -7441,7 +7441,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_127x55_ps12",
+          "ammo": "minedelta_ammo:md_127x55_ps12",
           "name": "12.7x55毫米 PS12",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -7450,7 +7450,7 @@
           "speed": 188
         },
         {
-          "ammo": "minedelta_ammo:eft_127x55_ps12b",
+          "ammo": "minedelta_ammo:md_127x55_ps12b",
           "name": "12.7x55毫米 PS12B",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -7466,7 +7466,7 @@
       "name_zh": "SCAR-H 战斗步枪",
       "name_en": "SCAR-H Battle Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 7.62,
       "armor_ignore": 0.36,
@@ -7477,7 +7477,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -7486,7 +7486,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -7495,7 +7495,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -7504,7 +7504,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -7513,7 +7513,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -7522,7 +7522,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -7531,7 +7531,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -7540,7 +7540,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 7.57,
           "armor_ignore": 0.25,
@@ -7628,7 +7628,7 @@
       "name_zh": "SCAR-MK20 精确射手步枪",
       "name_en": "SCAR-MK20 DMR",
       "type": "dmr",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 18,
       "armor_ignore": 0.5,
@@ -7639,7 +7639,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -7648,7 +7648,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -7657,7 +7657,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -7666,7 +7666,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -7675,7 +7675,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -7684,7 +7684,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -7693,7 +7693,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -7702,7 +7702,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 7.57,
           "armor_ignore": 0.25,
@@ -7718,7 +7718,7 @@
       "name_zh": "QBZ95B外贸型 5.56x45 短突击步枪",
       "name_en": "SDM QBZ95 5.56x45 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_556x45_warmage",
+      "ammo": "minedelta_ammo:md_556x45_warmage",
       "base_ammo_name": "5.56x45毫米 Warmage",
       "damage": 7.3,
       "armor_ignore": 0.25,
@@ -7729,7 +7729,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_556x45_fmj",
+          "ammo": "minedelta_ammo:md_556x45_fmj",
           "name": "5.56x45毫米 FMJ",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -7738,7 +7738,7 @@
           "speed": 380
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_hp",
+          "ammo": "minedelta_ammo:md_556x45_hp",
           "name": "5.56x45毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -7747,7 +7747,7 @@
           "speed": 377
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855",
+          "ammo": "minedelta_ammo:md_556x45_m855",
           "name": "5.56x45毫米 M855",
           "damage": 7.25,
           "armor_ignore": 0.33,
@@ -7756,7 +7756,7 @@
           "speed": 370
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m855a1",
+          "ammo": "minedelta_ammo:md_556x45_m855a1",
           "name": "5.56x45毫米 M855A1",
           "damage": 7.18,
           "armor_ignore": 0.41,
@@ -7765,7 +7765,7 @@
           "speed": 376
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856",
+          "ammo": "minedelta_ammo:md_556x45_m856",
           "name": "5.56x45毫米 M856",
           "damage": 7.12,
           "armor_ignore": 0.33,
@@ -7774,7 +7774,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m856a1",
+          "ammo": "minedelta_ammo:md_556x45_m856a1",
           "name": "5.56x45毫米 M856A1",
           "damage": 7.21,
           "armor_ignore": 0.41,
@@ -7783,7 +7783,7 @@
           "speed": 375
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_m995",
+          "ammo": "minedelta_ammo:md_556x45_m995",
           "name": "5.56x45毫米 M995",
           "damage": 7.12,
           "armor_ignore": 0.41,
@@ -7792,7 +7792,7 @@
           "speed": 397
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_mk255",
+          "ammo": "minedelta_ammo:md_556x45_mk255",
           "name": "5.56x45毫米 Mk255 Mod0",
           "damage": 7.37,
           "armor_ignore": 0.29,
@@ -7801,7 +7801,7 @@
           "speed": 374
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_sost",
+          "ammo": "minedelta_ammo:md_556x45_sost",
           "name": "5.56x45毫米 Mk318 Mod0(SOST)",
           "damage": 7.22,
           "armor_ignore": 0.37,
@@ -7810,7 +7810,7 @@
           "speed": 364
         },
         {
-          "ammo": "minedelta_ammo:eft_556x45_ssaap",
+          "ammo": "minedelta_ammo:md_556x45_ssaap",
           "name": "5.56x45毫米 SSA AP",
           "damage": 7.09,
           "armor_ignore": 0.45,
@@ -7826,7 +7826,7 @@
       "name_zh": "SKS 战术步枪",
       "name_en": "Sks Tactical Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 7.18,
       "armor_ignore": 0.31,
@@ -7837,7 +7837,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -7846,7 +7846,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -7855,7 +7855,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -7864,7 +7864,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -7873,7 +7873,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -7882,7 +7882,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -7891,7 +7891,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -7900,7 +7900,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -7909,7 +7909,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -7925,7 +7925,7 @@
       "name_zh": "SPAS-12 多功能霰弹枪",
       "name_en": "SPAS-12 Multi-purpose Shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_12g_7",
+      "ammo": "minedelta_ammo:md_12g_7",
       "base_ammo_name": "12/70 7毫米鹿弹",
       "damage": 4.5,
       "armor_ignore": 0.04,
@@ -7936,7 +7936,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_12g_50bmg",
+          "ammo": "minedelta_ammo:md_12g_50bmg",
           "name": "12/70 .50 BMG 简易独头弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -7945,7 +7945,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_65",
+          "ammo": "minedelta_ammo:md_12g_65",
           "name": "12/70 Express 6.5毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -7954,7 +7954,7 @@
           "speed": 126
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_7",
+          "ammo": "minedelta_ammo:md_12g_7",
           "name": "12/70 7毫米鹿弹",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -7963,7 +7963,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_ap20",
+          "ammo": "minedelta_ammo:md_12g_ap20",
           "name": "12/70 AP-20 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -7972,7 +7972,7 @@
           "speed": 150
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_flechette",
+          "ammo": "minedelta_ammo:md_12g_flechette",
           "name": "12/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.064,
@@ -7981,7 +7981,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_piranha",
+          "ammo": "minedelta_ammo:md_12g_piranha",
           "name": "12/70 “食人鱼”",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -7990,7 +7990,7 @@
           "speed": 95
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_poleva3",
+          "ammo": "minedelta_ammo:md_12g_poleva3",
           "name": "12/70 Poleva-3 独头弹",
           "damage": 2.5,
           "armor_ignore": 0.016,
@@ -7999,7 +7999,7 @@
           "speed": 122
         },
         {
-          "ammo": "minedelta_ammo:eft_12g_rip",
+          "ammo": "minedelta_ammo:md_12g_rip",
           "name": "12/70 RIP",
           "damage": 2.5,
           "armor_ignore": 0.0,
@@ -8104,7 +8104,7 @@
       "name_zh": "SR-2M 石楠 9x21 毫米冲锋枪",
       "name_en": "SR-2M 9x21 SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_9x21_sp12",
+      "ammo": "minedelta_ammo:md_9x21_sp12",
       "base_ammo_name": "9x21毫米 SP12",
       "damage": 5.0,
       "armor_ignore": 0.07,
@@ -8115,7 +8115,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x21_sp11",
+          "ammo": "minedelta_ammo:md_9x21_sp11",
           "name": "9x21毫米 SP11",
           "damage": 6.08,
           "armor_ignore": 0.074,
@@ -8124,7 +8124,7 @@
           "speed": 121
         },
         {
-          "ammo": "minedelta_ammo:eft_9x21_sp10",
+          "ammo": "minedelta_ammo:md_9x21_sp10",
           "name": "9x21毫米 SP10",
           "damage": 6.08,
           "armor_ignore": 0.098,
@@ -8133,7 +8133,7 @@
           "speed": 120
         },
         {
-          "ammo": "minedelta_ammo:eft_9x21_7u4",
+          "ammo": "minedelta_ammo:md_9x21_7u4",
           "name": "9x21毫米 7U4",
           "damage": 6.08,
           "armor_ignore": 0.05,
@@ -8142,7 +8142,7 @@
           "speed": 88
         },
         {
-          "ammo": "minedelta_ammo:eft_9x21_sp13",
+          "ammo": "minedelta_ammo:md_9x21_sp13",
           "name": "9x21毫米 SP13",
           "damage": 6.08,
           "armor_ignore": 0.146,
@@ -8151,7 +8151,7 @@
           "speed": 120
         },
         {
-          "ammo": "minedelta_ammo:eft_9x21_7n42",
+          "ammo": "minedelta_ammo:md_9x21_7n42",
           "name": "9x21 毫米 7N42“凿刀”穿甲手枪弹",
           "damage": 6.08,
           "armor_ignore": 0.05,
@@ -8167,7 +8167,7 @@
       "name_zh": "SR-3M 9x39紧凑型突击步枪",
       "name_en": "SR-3M 9x39 assault rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_9x39_fmj",
+      "ammo": "minedelta_ammo:md_9x39_fmj",
       "base_ammo_name": "9x39毫米 FMJ",
       "damage": 7.0,
       "armor_ignore": 0.27,
@@ -8178,7 +8178,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp5",
+          "ammo": "minedelta_ammo:md_9x39_sp5",
           "name": "9x39毫米 SP-5",
           "damage": 7.68,
           "armor_ignore": 0.25,
@@ -8187,7 +8187,7 @@
           "speed": 140
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_pab9",
+          "ammo": "minedelta_ammo:md_9x39_pab9",
           "name": "9x39毫米 PAB-9",
           "damage": 9.0,
           "armor_ignore": 0.33,
@@ -8196,7 +8196,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp6",
+          "ammo": "minedelta_ammo:md_9x39_sp6",
           "name": "9x39毫米 SP-6",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -8205,7 +8205,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_bp",
+          "ammo": "minedelta_ammo:md_9x39_bp",
           "name": "9x39毫米 7N12 BP",
           "damage": 9.0,
           "armor_ignore": 0.45,
@@ -8214,7 +8214,7 @@
           "speed": 155
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_spp",
+          "ammo": "minedelta_ammo:md_9x39_spp",
           "name": "9x39毫米 7N9 SPP",
           "damage": 7.0,
           "armor_ignore": 0.29,
@@ -8230,7 +8230,7 @@
       "name_zh": "SR-3M [无防尘盖]",
       "name_en": "SR-3M [No cover]",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_9x39_fmj",
+      "ammo": "minedelta_ammo:md_9x39_fmj",
       "base_ammo_name": "9x39毫米 FMJ",
       "damage": 7.0,
       "armor_ignore": 0.27,
@@ -8241,7 +8241,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp5",
+          "ammo": "minedelta_ammo:md_9x39_sp5",
           "name": "9x39毫米 SP-5",
           "damage": 7.68,
           "armor_ignore": 0.25,
@@ -8250,7 +8250,7 @@
           "speed": 140
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_pab9",
+          "ammo": "minedelta_ammo:md_9x39_pab9",
           "name": "9x39毫米 PAB-9",
           "damage": 9.0,
           "armor_ignore": 0.33,
@@ -8259,7 +8259,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_sp6",
+          "ammo": "minedelta_ammo:md_9x39_sp6",
           "name": "9x39毫米 SP-6",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -8268,7 +8268,7 @@
           "speed": 180
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_bp",
+          "ammo": "minedelta_ammo:md_9x39_bp",
           "name": "9x39毫米 7N12 BP",
           "damage": 9.0,
           "armor_ignore": 0.45,
@@ -8277,7 +8277,7 @@
           "speed": 155
         },
         {
-          "ammo": "minedelta_ammo:eft_9x39_spp",
+          "ammo": "minedelta_ammo:md_9x39_spp",
           "name": "9x39毫米 7N9 SPP",
           "damage": 7.0,
           "armor_ignore": 0.29,
@@ -8293,7 +8293,7 @@
       "name_zh": "斯太尔 SSG-08 狙击枪",
       "name_en": "",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_762x51_m80",
+      "ammo": "minedelta_ammo:md_762x51_m80",
       "base_ammo_name": "7.62x51毫米 M80",
       "damage": 13.0,
       "armor_ignore": 0.65,
@@ -8304,7 +8304,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 12.1,
           "armor_ignore": 0.61,
@@ -8313,7 +8313,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8322,7 +8322,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 13.9,
           "armor_ignore": 0.67,
@@ -8331,7 +8331,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 13.7,
           "armor_ignore": 0.73,
@@ -8340,7 +8340,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 15.0,
           "armor_ignore": 0.79,
@@ -8349,7 +8349,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 17.6,
           "armor_ignore": 0.85,
@@ -8358,7 +8358,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 12.2,
           "armor_ignore": 0.61,
@@ -8367,7 +8367,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_un",
+          "ammo": "minedelta_ammo:md_762x51_un",
           "name": "7.62x51毫米 Ultra Nosler",
           "damage": 12.0,
           "armor_ignore": 0.55,
@@ -8383,7 +8383,7 @@
       "name_zh": "SV98 狙击步枪",
       "name_en": "",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_762x54r_lps",
+      "ammo": "minedelta_ammo:md_762x54r_lps",
       "base_ammo_name": "7.62x54R LPS Gzh",
       "damage": 12.2,
       "armor_ignore": 0.85,
@@ -8394,7 +8394,7 @@
       "ammo_amount": 7,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8403,7 +8403,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 18.0,
           "armor_ignore": 0.73,
@@ -8412,7 +8412,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 18.0,
           "armor_ignore": 0.85,
@@ -8421,7 +8421,7 @@
           "speed": 330
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8430,7 +8430,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+          "ammo": "minedelta_ammo:md_762x54r_hpbt",
           "name": "7.62x54毫米 R HP BT",
           "damage": 18.0,
           "armor_ignore": 0.55,
@@ -8439,7 +8439,7 @@
           "speed": 336
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8448,7 +8448,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8457,7 +8457,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8466,7 +8466,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8482,7 +8482,7 @@
       "name_zh": "SV-99 .22lr 微声狙击步枪",
       "name_en": "SV-99 .22LR Microsonic sniper rifle",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_22lr",
+      "ammo": "minedelta_ammo:md_22lr",
       "base_ammo_name": ".22LR",
       "damage": 12.0,
       "armor_ignore": 0.55,
@@ -8499,7 +8499,7 @@
       "name_zh": "SVD 狙击步枪",
       "name_en": "SVD",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_762x54r_lps",
+      "ammo": "minedelta_ammo:md_762x54r_lps",
       "base_ammo_name": "7.62x54R LPS Gzh",
       "damage": 13.2,
       "armor_ignore": 0.6,
@@ -8510,7 +8510,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8519,7 +8519,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 18.0,
           "armor_ignore": 0.73,
@@ -8528,7 +8528,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 18.0,
           "armor_ignore": 0.85,
@@ -8537,7 +8537,7 @@
           "speed": 330
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8546,7 +8546,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+          "ammo": "minedelta_ammo:md_762x54r_hpbt",
           "name": "7.62x54毫米 R HP BT",
           "damage": 18.0,
           "armor_ignore": 0.55,
@@ -8555,7 +8555,7 @@
           "speed": 336
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8564,7 +8564,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8573,7 +8573,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8582,7 +8582,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8598,7 +8598,7 @@
       "name_zh": "德拉贡诺夫 SVDS 7.62x54 半自动狙击步枪",
       "name_en": "Dragunov SVDS 7.62x54 Semi-Automatic Sniper Rifle",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_762x54r_hpbt",
+      "ammo": "minedelta_ammo:md_762x54r_hpbt",
       "base_ammo_name": "7.62x54毫米 R HP BT",
       "damage": 12.6,
       "armor_ignore": 0.57,
@@ -8609,7 +8609,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x54r_spbt",
+          "ammo": "minedelta_ammo:md_762x54r_spbt",
           "name": "7.62x54毫米 R SP BT",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8618,7 +8618,7 @@
           "speed": 306
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_fmj",
+          "ammo": "minedelta_ammo:md_762x54r_fmj",
           "name": "7.62x54毫米 R FMJ",
           "damage": 18.0,
           "armor_ignore": 0.61,
@@ -8627,7 +8627,7 @@
           "speed": 323
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_t46m",
+          "ammo": "minedelta_ammo:md_762x54r_t46m",
           "name": "7.62x54R T-46M",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8636,7 +8636,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_lps",
+          "ammo": "minedelta_ammo:md_762x54r_lps",
           "name": "7.62x54R LPS Gzh",
           "damage": 18.0,
           "armor_ignore": 0.67,
@@ -8645,7 +8645,7 @@
           "speed": 353
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n1",
+          "ammo": "minedelta_ammo:md_762x54r_7n1",
           "name": "7.62x54R 7N1狙击弹",
           "damage": 18.0,
           "armor_ignore": 0.73,
@@ -8654,7 +8654,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7bt1",
+          "ammo": "minedelta_ammo:md_762x54r_7bt1",
           "name": "7.62x54R 7BT1",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8663,7 +8663,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_snb",
+          "ammo": "minedelta_ammo:md_762x54r_snb",
           "name": "7.62x54R SNB",
           "damage": 18.0,
           "armor_ignore": 0.79,
@@ -8672,7 +8672,7 @@
           "speed": 356
         },
         {
-          "ammo": "minedelta_ammo:eft_762x54r_7n37",
+          "ammo": "minedelta_ammo:md_762x54r_7n37",
           "name": "7.62x54R 7N37",
           "damage": 18.0,
           "armor_ignore": 0.85,
@@ -8821,7 +8821,7 @@
       "name_zh": "永恒 .50 Z型",
       "name_en": "Timeless .50 Z-Type",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_50ae_fmj",
+      "ammo": "minedelta_ammo:md_50ae_fmj",
       "base_ammo_name": ".50 AE FMJ",
       "damage": 8.1,
       "armor_ignore": 0.26,
@@ -8832,7 +8832,7 @@
       "ammo_amount": 8,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_50ae_cs",
+          "ammo": "minedelta_ammo:md_50ae_cs",
           "name": ".50 AE实心铜弹",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -8841,7 +8841,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_50ae_fmj",
+          "ammo": "minedelta_ammo:md_50ae_fmj",
           "name": ".50 AE FMJ",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -8850,7 +8850,7 @@
           "speed": 129
         },
         {
-          "ammo": "minedelta_ammo:eft_50ae_jhp",
+          "ammo": "minedelta_ammo:md_50ae_jhp",
           "name": ".50 AE JHP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -8866,7 +8866,7 @@
       "name_zh": "TOZ-106 20铅径 栓动霰弹枪",
       "name_en": "TOZ-106 20ga shotgun",
       "type": "shotgun",
-      "ammo": "minedelta_ammo:eft_2070_75",
+      "ammo": "minedelta_ammo:md_2070_75",
       "base_ammo_name": "20/70 7.5毫米鹿弹",
       "damage": 2.5,
       "armor_ignore": 0.0,
@@ -8877,7 +8877,7 @@
       "ammo_amount": 2,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_2070_flechette",
+          "ammo": "minedelta_ammo:md_2070_flechette",
           "name": "20/70 箭形弹",
           "damage": 2.5,
           "armor_ignore": 0.048,
@@ -8886,7 +8886,7 @@
           "speed": 117
         },
         {
-          "ammo": "minedelta_ammo:eft_2070_6u",
+          "ammo": "minedelta_ammo:md_2070_6u",
           "name": "Poleva-6u 20/70独头弹",
           "damage": 2.5,
           "armor_ignore": 0.032,
@@ -8895,7 +8895,7 @@
           "speed": 130
         },
         {
-          "ammo": "minedelta_ammo:eft_2070_tss",
+          "ammo": "minedelta_ammo:md_2070_tss",
           "name": "20/70 TSS 穿甲独头弹",
           "damage": 2.5,
           "armor_ignore": 0.08,
@@ -8983,7 +8983,7 @@
       "name_zh": "81-1式 制式步枪",
       "name_en": "Type 81-1 Service Rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 7.31,
       "armor_ignore": 0.29,
@@ -8994,7 +8994,7 @@
       "ammo_amount": 30,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -9003,7 +9003,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -9012,7 +9012,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -9021,7 +9021,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -9030,7 +9030,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -9039,7 +9039,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -9048,7 +9048,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -9057,7 +9057,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -9066,7 +9066,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -9082,7 +9082,7 @@
       "name_zh": "P46/HK UCP 4.6X30 手枪",
       "name_en": "P46/HK UCP 4.6x30 pistol",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_46x30_asx",
+      "ammo": "minedelta_ammo:md_46x30_asx",
       "base_ammo_name": "4.6x30毫米 Action SX",
       "damage": 6.7,
       "armor_ignore": 0.2,
@@ -9093,7 +9093,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_46x30_fmjsx",
+          "ammo": "minedelta_ammo:md_46x30_fmjsx",
           "name": "4.6x30毫米 FMJ SX",
           "damage": 7.2,
           "armor_ignore": 0.29,
@@ -9102,7 +9102,7 @@
           "speed": 182
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_jspsx",
+          "ammo": "minedelta_ammo:md_46x30_jspsx",
           "name": "4.6x30毫米 JSP SX",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -9111,7 +9111,7 @@
           "speed": 170
         },
         {
-          "ammo": "minedelta_ammo:eft_46x30_apsx",
+          "ammo": "minedelta_ammo:md_46x30_apsx",
           "name": "4.6x30毫米 AP SX",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -9127,7 +9127,7 @@
       "name_zh": "HK UMP 45冲锋枪",
       "name_en": "HK UMP45 .45 ACP SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 6.0,
       "armor_ignore": 0.09,
@@ -9138,7 +9138,7 @@
       "ammo_amount": 25,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 5.4,
           "armor_ignore": 0.05,
@@ -9147,7 +9147,7 @@
           "speed": 86
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -9163,7 +9163,7 @@
       "name_zh": "UMP45 冲锋枪",
       "name_en": "UMP45 SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 7.0,
       "armor_ignore": 0.08,
@@ -9174,7 +9174,7 @@
       "ammo_amount": 25,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -9183,7 +9183,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -9192,7 +9192,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 5.4,
           "armor_ignore": 0.05,
@@ -9280,7 +9280,7 @@
       "name_zh": "USP 消音版",
       "name_en": "",
       "type": "pistol",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 7.5,
       "armor_ignore": 0.26,
@@ -9291,7 +9291,7 @@
       "ammo_amount": 12,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 6.0,
           "armor_ignore": 0.35,
@@ -9300,7 +9300,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 7.8,
           "armor_ignore": 0.26,
@@ -9309,7 +9309,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 9.0,
           "armor_ignore": 0.2,
@@ -9424,7 +9424,7 @@
       "name_zh": "狂徒",
       "name_en": "",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x39_ps",
+      "ammo": "minedelta_ammo:md_762x39_ps",
       "base_ammo_name": "7.62x39毫米 PS",
       "damage": 7.31,
       "armor_ignore": 0.36,
@@ -9435,7 +9435,7 @@
       "ammo_amount": 25,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x39_bp",
+          "ammo": "minedelta_ammo:md_762x39_bp",
           "name": "7.62x39毫米 BP",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -9444,7 +9444,7 @@
           "speed": 283
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_fmj",
+          "ammo": "minedelta_ammo:md_762x39_fmj",
           "name": "7.62x39毫米 FMJ",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -9453,7 +9453,7 @@
           "speed": 267
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_hp",
+          "ammo": "minedelta_ammo:md_762x39_hp",
           "name": "7.62x39毫米 HP",
           "damage": 7.43,
           "armor_ignore": 0.25,
@@ -9462,7 +9462,7 @@
           "speed": 261
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_maiap",
+          "ammo": "minedelta_ammo:md_762x39_maiap",
           "name": "7.62x39毫米 MAI AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -9471,7 +9471,7 @@
           "speed": 290
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_pp",
+          "ammo": "minedelta_ammo:md_762x39_pp",
           "name": "7.62x39毫米 PP gzh",
           "damage": 7.43,
           "armor_ignore": 0.41,
@@ -9480,7 +9480,7 @@
           "speed": 254
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_ps",
+          "ammo": "minedelta_ammo:md_762x39_ps",
           "name": "7.62x39毫米 PS",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -9489,7 +9489,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_sp",
+          "ammo": "minedelta_ammo:md_762x39_sp",
           "name": "7.62x39毫米 SP",
           "damage": 7.43,
           "armor_ignore": 0.29,
@@ -9498,7 +9498,7 @@
           "speed": 276
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_t45m",
+          "ammo": "minedelta_ammo:md_762x39_t45m",
           "name": "7.62x39毫米 T45M1",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -9507,7 +9507,7 @@
           "speed": 260
         },
         {
-          "ammo": "minedelta_ammo:eft_762x39_us",
+          "ammo": "minedelta_ammo:md_762x39_us",
           "name": "7.62x39毫米 US",
           "damage": 7.43,
           "armor_ignore": 0.33,
@@ -9523,7 +9523,7 @@
       "name_zh": "TDI Kriss Vector Gen.2 .45 ACP 冲锋枪",
       "name_en": "TDI KRISS Vector Gen.2 .45 ACP SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 6.2,
       "armor_ignore": 0.09,
@@ -9534,7 +9534,7 @@
       "ammo_amount": 13,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 5.4,
           "armor_ignore": 0.05,
@@ -9543,7 +9543,7 @@
           "speed": 86
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -9559,7 +9559,7 @@
       "name_zh": "维克托 冲锋枪",
       "name_en": "Vector SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_45acp_fmj",
+      "ammo": "minedelta_ammo:md_45acp_fmj",
       "base_ammo_name": ".45 ACP FMJ",
       "damage": 5.0,
       "armor_ignore": 0.09,
@@ -9570,7 +9570,7 @@
       "ammo_amount": 20,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_45acp_ap",
+          "ammo": "minedelta_ammo:md_45acp_ap",
           "name": ".45 ACP AP",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -9579,7 +9579,7 @@
           "speed": 87.6
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_fmj",
+          "ammo": "minedelta_ammo:md_45acp_fmj",
           "name": ".45 ACP FMJ",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -9588,7 +9588,7 @@
           "speed": 100
         },
         {
-          "ammo": "minedelta_ammo:eft_45acp_rip",
+          "ammo": "minedelta_ammo:md_45acp_rip",
           "name": ".45 RIP",
           "damage": 5.4,
           "armor_ignore": 0.05,
@@ -9604,7 +9604,7 @@
       "name_zh": "TDI Kriss Vector Gen.2 9x19 冲锋枪",
       "name_en": "TDI Kriss Vector Gen.2 9x19 SMG",
       "type": "smg",
-      "ammo": "minedelta_ammo:eft_9x19_pso",
+      "ammo": "minedelta_ammo:md_9x19_pso",
       "base_ammo_name": "9x19毫米 PSO gzh",
       "damage": 5.8,
       "armor_ignore": 0.07,
@@ -9615,7 +9615,7 @@
       "ammo_amount": 17,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_9x19_rip",
+          "ammo": "minedelta_ammo:md_9x19_rip",
           "name": "9x19毫米 RIP",
           "damage": 6.8,
           "armor_ignore": 0.05,
@@ -9624,7 +9624,7 @@
           "speed": 112
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_qm",
+          "ammo": "minedelta_ammo:md_9x19_qm",
           "name": "9x19毫米 QuakeMaker",
           "damage": 6.8,
           "armor_ignore": 0.074,
@@ -9633,7 +9633,7 @@
           "speed": 85
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_cci",
+          "ammo": "minedelta_ammo:md_9x19_cci",
           "name": "9x19毫米 Luger CCI",
           "damage": 5.4,
           "armor_ignore": 0.074,
@@ -9642,7 +9642,7 @@
           "speed": 123
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_gt",
+          "ammo": "minedelta_ammo:md_9x19_gt",
           "name": "9x19毫米 绿色曳光弹",
           "damage": 5.4,
           "armor_ignore": 0.098,
@@ -9651,7 +9651,7 @@
           "speed": 107
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_m882",
+          "ammo": "minedelta_ammo:md_9x19_m882",
           "name": "9x19毫米 FMJ M882",
           "damage": 5.4,
           "armor_ignore": 0.122,
@@ -9660,7 +9660,7 @@
           "speed": 113
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_pst",
+          "ammo": "minedelta_ammo:md_9x19_pst",
           "name": "9x19毫米 Pst gzh",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -9669,7 +9669,7 @@
           "speed": 134
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_ap63",
+          "ammo": "minedelta_ammo:md_9x19_ap63",
           "name": "9x19毫米 AP 6.3",
           "damage": 5.4,
           "armor_ignore": 0.146,
@@ -9678,7 +9678,7 @@
           "speed": 115
         },
         {
-          "ammo": "minedelta_ammo:eft_9x19_7n31",
+          "ammo": "minedelta_ammo:md_9x19_7n31",
           "name": "9x19毫米 7N31",
           "damage": 5.4,
           "armor_ignore": 0.17,
@@ -9694,7 +9694,7 @@
       "name_zh": "VKS 12.7x55 微声狙击步枪",
       "name_en": "VKS 12.7x55 Sniper rifle",
       "type": "sniper",
-      "ammo": "minedelta_ammo:eft_127x54_sts130pt",
+      "ammo": "minedelta_ammo:md_127x54_sts130pt",
       "base_ammo_name": "12.7x55毫米 SC-130PT",
       "damage": 14.6,
       "armor_ignore": 0.6,
@@ -9705,7 +9705,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_127x54_sts130pt2",
+          "ammo": "minedelta_ammo:md_127x54_sts130pt2",
           "name": "12.7x55毫米 SC-130PT2",
           "damage": 15.0,
           "armor_ignore": 0.67,
@@ -9714,7 +9714,7 @@
           "speed": 250
         },
         {
-          "ammo": "minedelta_ammo:eft_127x54_sts130vps",
+          "ammo": "minedelta_ammo:md_127x54_sts130vps",
           "name": "12.7x55毫米 SC-130VPS",
           "damage": 15.0,
           "armor_ignore": 0.85,
@@ -9730,7 +9730,7 @@
       "name_zh": "Vepr Hunter/VPO-101 7.62x51 卡宾枪",
       "name_en": "Vepr Hunter/VPO-101 7.62x51 rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_762x51_un",
+      "ammo": "minedelta_ammo:md_762x51_un",
       "base_ammo_name": "7.62x51毫米 Ultra Nosler",
       "damage": 7.98,
       "armor_ignore": 0.28,
@@ -9741,7 +9741,7 @@
       "ammo_amount": 5,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_762x51_sp",
+          "ammo": "minedelta_ammo:md_762x51_sp",
           "name": "7.62x51毫米 TPZ SP",
           "damage": 7.62,
           "armor_ignore": 0.29,
@@ -9750,7 +9750,7 @@
           "speed": 334
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_fmj",
+          "ammo": "minedelta_ammo:md_762x51_fmj",
           "name": "7.62x51毫米 BPZ FMJ",
           "damage": 7.6,
           "armor_ignore": 0.29,
@@ -9759,7 +9759,7 @@
           "speed": 346
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m62",
+          "ammo": "minedelta_ammo:md_762x51_m62",
           "name": "7.62x51毫米 M62",
           "damage": 8.02,
           "armor_ignore": 0.33,
@@ -9768,7 +9768,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80",
+          "ammo": "minedelta_ammo:md_762x51_m80",
           "name": "7.62x51毫米 M80",
           "damage": 7.98,
           "armor_ignore": 0.37,
@@ -9777,7 +9777,7 @@
           "speed": 340
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m80a1",
+          "ammo": "minedelta_ammo:md_762x51_m80a1",
           "name": "7.62x51毫米 M80A1",
           "damage": 8.29,
           "armor_ignore": 0.41,
@@ -9786,7 +9786,7 @@
           "speed": 372
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m61",
+          "ammo": "minedelta_ammo:md_762x51_m61",
           "name": "7.62x51毫米 M61",
           "damage": 9.0,
           "armor_ignore": 0.41,
@@ -9795,7 +9795,7 @@
           "speed": 344
         },
         {
-          "ammo": "minedelta_ammo:eft_762x51_m993",
+          "ammo": "minedelta_ammo:md_762x51_m993",
           "name": "7.62x51毫米 M993",
           "damage": 8.91,
           "armor_ignore": 0.45,
@@ -9811,7 +9811,7 @@
       "name_zh": "VPO-209 .366TKM 卡宾枪",
       "name_en": "VPO209 .366 rifle",
       "type": "rifle",
-      "ammo": "minedelta_ammo:eft_366_tkm_fmj",
+      "ammo": "minedelta_ammo:md_366_tkm_fmj",
       "base_ammo_name": ".366 TKM FMJ",
       "damage": 7.31,
       "armor_ignore": 0.3,
@@ -9822,7 +9822,7 @@
       "ammo_amount": 10,
       "ammo_types": [
         {
-          "ammo": "minedelta_ammo:eft_366_tkm_eko",
+          "ammo": "minedelta_ammo:md_366_tkm_eko",
           "name": ".366 TKM EKO",
           "damage": 7.43,
           "armor_ignore": 0.37,
@@ -9831,7 +9831,7 @@
           "speed": 300
         },
         {
-          "ammo": "minedelta_ammo:eft_366_ap",
+          "ammo": "minedelta_ammo:md_366_ap",
           "name": ".366 AP",
           "damage": 7.43,
           "armor_ignore": 0.45,
@@ -9840,7 +9840,7 @@
           "speed": 280
         },
         {
-          "ammo": "minedelta_ammo:eft_366_tkm_shotshell",
+          "ammo": "minedelta_ammo:md_366_tkm_shotshell",
           "name": ".366 TKM 霰弹",
           "damage": 7.25,
           "armor_ignore": 0.25,
