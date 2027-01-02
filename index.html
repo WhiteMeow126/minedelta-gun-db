@@ -68,6 +68,8 @@ table{width:100%;border-collapse:collapse;font-size:12px}
 th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
 th{background:var(--soft);color:var(--muted);font-weight:600;white-space:nowrap}
 td.num{font-variant-numeric:tabular-nums}
+td.ico{width:40px;padding:4px 6px}
+td.ico img{width:32px;height:32px;image-rendering:pixelated;vertical-align:middle}
 .note{background:var(--orange-bg);border:1px solid var(--orange-line);color:#92400e;border-radius:7px;padding:8px 12px;font-size:12px;margin-bottom:12px}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 0}
 footer{max-width:1200px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:11px}
@@ -156,7 +158,8 @@ function filtered(){
 function keyOf(x,i){return nm(x)+'|'+i;}
 function detailHtml(x){
   if(tab==='gun'){
-    const ats=x.ammo_types||[];
+    const ammoIcon={};DATA.ammo.forEach(a=>{if(a.name&&a.icon)ammoIcon[a.name]=a.icon;});
+    const ats=(x.ammo_types||[]).map(a=>({...a,icon:ammoIcon[a.name]||''}));
     return `<div class="detail">
       ${x.wip?'<div class="note">【WIP】该枪械模型 / 贴图尚在制作中，当前为兼容版本。</div>':''}
       <h3>${esc(nm(x))}</h3>
@@ -167,8 +170,8 @@ function detailHtml(x){
         <div class="stat"><span class="k">适配弹种</span><span class="v">${ats.length} 种</span></div>
         <div class="stat mat"><span class="k">材料列表</span><span class="v">${esc(mats(x))}</span></div>
       </div>
-      ${ats.length?`<table><thead><tr><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>弹速</th></tr></thead><tbody>
-        ${ats.map(a=>`<tr><td>${esc(a.name||'')}</td><td><span class="badge T${esc(a.penetration)}">T${esc(a.penetration)}</span></td><td class="num">${fmt(a.damage)}</td><td class="num">${fmt(a.armor_ignore)}</td><td class="num">${fmt(a.pierce)}</td><td class="num">${fmt(a.speed)}</td></tr>`).join('')}
+      ${ats.length?`<table><thead><tr><th>图标</th><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>弹速</th></tr></thead><tbody>
+        ${ats.map(a=>`<tr><td class="ico">${a.icon?`<img src="${a.icon}" alt="">`:''}</td><td>${esc(a.name||'')}</td><td><span class="badge T${esc(a.penetration)}">T${esc(a.penetration)}</span></td><td class="num">${fmt(a.damage)}</td><td class="num">${fmt(a.armor_ignore)}</td><td class="num">${fmt(a.pierce)}</td><td class="num">${fmt(a.speed)}</td></tr>`).join('')}
       </tbody></table>`:''}
     </div>`;
   }
@@ -247,7 +250,7 @@ function exportCsv(){
   a.download=`Minedelta_${cfg().short}.csv`;a.click();URL.revokeObjectURL(a.href);
 }
 async function init(){
-  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101e',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
+  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101f',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
   $('q').value=qp.get('q')||'';$('q').placeholder=cfg().ph;$('crumbCur').textContent=cfg().short;
   renderTabs();renderFilters();
   const ty=qp.get('type');if(ty)$('type').value=ty;
