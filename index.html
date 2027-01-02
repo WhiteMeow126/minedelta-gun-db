@@ -250,7 +250,7 @@ function exportCsv(){
   a.download=`Minedelta_${cfg().short}.csv`;a.click();URL.revokeObjectURL(a.href);
 }
 async function init(){
-  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101l',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
+  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101m',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
   $('q').value=qp.get('q')||'';$('q').placeholder=cfg().ph;$('crumbCur').textContent=cfg().short;
   renderTabs();renderFilters();
   const ty=qp.get('type');if(ty)$('type').value=ty;
