@@ -140,6 +140,7 @@ function renderFilters(){
   $('skinTip').style.display=tab==='skin'?'':'none';
 }
 function nm(x){return x.name||x.display_name||x.name_zh||x.name_en||'';}
+function mats(x){return x.materials||'无配方';}
 function filtered(){
   const q=$('q').value.trim().toLowerCase(), ty=$('type').value, tr=$('tier').value;
   return list().filter(x=>{
@@ -162,6 +163,7 @@ function detailHtml(x){
         <div class="stat"><span class="k">穿甲率</span><span class="v">${fmt(x.armor_ignore)}</span></div>
         <div class="stat"><span class="k">穿透</span><span class="v">${fmt(x.pierce)}</span></div>
         <div class="stat"><span class="k">适配弹种</span><span class="v">${ats.length} 种</span></div>
+        <div class="stat"><span class="k">材料列表</span><span class="v">${esc(mats(x))}</span></div>
       </div>
       ${ats.length?`<table><thead><tr><th>可用弹药</th><th>等级</th><th>伤害</th><th>穿甲率</th><th>穿透</th><th>弹速</th></tr></thead><tbody>
         ${ats.map(a=>`<tr><td>${esc(a.name||'')}</td><td><span class="badge T${esc(a.penetration)}">T${esc(a.penetration)}</span></td><td class="num">${fmt(a.damage)}</td><td class="num">${fmt(a.armor_ignore)}</td><td class="num">${fmt(a.pierce)}</td><td class="num">${fmt(a.speed)}</td></tr>`).join('')}
@@ -176,7 +178,7 @@ function detailHtml(x){
         <div class="stat"><span class="k">形式</span><span class="v">${esc(x.kind||'')}</span></div>
         <div class="stat"><span class="k">${isMod?'适用基础枪':'基础枪'}</span><span class="v">${esc(isMod?(x.gun_name||'-'):'无')}</span></div>
         <div class="stat"><span class="k">枪种</span><span class="v">${esc(x.gun_type_zh||'')}</span></div>
-        <div class="stat"><span class="k">获取方式</span><span class="v">${isMod?'安装到基础枪模块槽':'独立枪械（无配方）'}</span></div>
+        <div class="stat"><span class="k">材料列表</span><span class="v">${esc(mats(x))}</span></div>
       </div>
       ${isMod&&x.gun_icon?`<div class="compare"><div><img src="${x.gun_icon}" alt=""><span>基础枪</span></div><div class="arrow">→</div><div><img src="${x.icon}" alt=""><span>涂装模块</span></div></div>`:''}
     </div>`;
@@ -187,7 +189,7 @@ function detailHtml(x){
       <h3>${esc(nm(x))}</h3>
       <div class="stats">
         <div class="stat"><span class="k">类型</span><span class="v">${esc(x.type||'')}</span></div>
-        <div class="stat"><span class="k">获取方式</span><span class="v">${x.craftable?'工作台合成':'暂未开放'}</span></div>
+        <div class="stat"><span class="k">材料列表</span><span class="v">${esc(mats(x))}</span></div>
       </div>
     </div>`;
   }
@@ -200,7 +202,7 @@ function detailHtml(x){
       <div class="stat"><span class="k">穿甲率</span><span class="v">${fmt(x.armor_ignore)}</span></div>
       <div class="stat"><span class="k">穿透</span><span class="v">${fmt(x.pierce)}</span></div>
       <div class="stat"><span class="k">弹速</span><span class="v">${fmt(x.speed)}</span></div>
-      <div class="stat"><span class="k">获取方式</span><span class="v">${x.craftable?'工作台合成':'暂未开放'}</span></div>
+      <div class="stat"><span class="k">材料列表</span><span class="v">${esc(mats(x))}</span></div>
     </div>
   </div>`;
 }
@@ -232,18 +234,18 @@ function render(){
 function exportCsv(){
   const rows=filtered();
   let head,body;
-  if(tab==='gun'){head=['枪械名称','伤害','穿甲率','穿透','穿透等级','适配弹种','状态'];
-    body=rows.map(g=>[nm(g),g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成']);}
-  else if(tab==='skin'){head=['皮肤名称','形式','适用基础枪','枪种','获取方式'];
-    body=rows.map(s=>[s.full_name||s.name,s.kind,s.kind==='涂装模块'?(s.gun_name||''):'',s.gun_type_zh||'',s.kind==='涂装模块'?'安装到基础枪模块槽':'独立枪械（无配方）']);}
-  else if(tab==='attachment'){head=['配件名称','类型','状态','可制作'];body=rows.map(a=>[a.name,a.type,a.wip?'WIP':'已完成',a.craftable?'是':'否']);}
-  else {head=['弹药名称','口径','等级','伤害','穿甲率','穿透','弹速','可制作'];body=rows.map(a=>[a.name,a.caliber,'T'+a.tier,a.damage,a.armor_ignore,a.pierce,a.speed,a.craftable?'是':'否']);}
+  if(tab==='gun'){head=['枪械名称','伤害','穿甲率','穿透','穿透等级','适配弹种','状态','材料列表'];
+    body=rows.map(g=>[nm(g),g.damage,g.armor_ignore,g.pierce,g.penetration||'',(g.ammo_types||[]).map(a=>a.name).join('、'),g.wip?'WIP':'已完成',mats(g)]);}
+  else if(tab==='skin'){head=['皮肤名称','形式','适用基础枪','枪种','材料列表'];
+    body=rows.map(s=>[s.full_name||s.name,s.kind,s.kind==='涂装模块'?(s.gun_name||''):'',s.gun_type_zh||'',mats(s)]);}
+  else if(tab==='attachment'){head=['配件名称','类型','状态','可制作','材料列表'];body=rows.map(a=>[a.name,a.type,a.wip?'WIP':'已完成',a.craftable?'是':'否',mats(a)]);}
+  else {head=['弹药名称','口径','等级','伤害','穿甲率','穿透','弹速','可制作','材料列表'];body=rows.map(a=>[a.name,a.caliber,'T'+a.tier,a.damage,a.armor_ignore,a.pierce,a.speed,a.craftable?'是':'否',mats(a)]);}
   const csv='\ufeff'+[head,...body].map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
   a.download=`Minedelta_${cfg().short}.csv`;a.click();URL.revokeObjectURL(a.href);
 }
 async function init(){
-  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101d',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
+  await Promise.all(TABS.map(async t=>{try{const r=await fetch(t.file+'?v=20270101e',{cache:'no-store'});DATA[t.id]=(await r.json())[t.key]||[];}catch(e){DATA[t.id]=[];}}));
   $('q').value=qp.get('q')||'';$('q').placeholder=cfg().ph;$('crumbCur').textContent=cfg().short;
   renderTabs();renderFilters();
   const ty=qp.get('type');if(ty)$('type').value=ty;
